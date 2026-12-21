@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#071613">
 <meta name="robots" content="noindex">
-<title>Nox Lunata · Restoration Druid Pre-Raid BiS | WoW Forever</title>
-<meta name="description" content="Compare level 60 Restoration Druid pre-raid gear for WoW Forever. Find every boss, quest and crafted piece and track your collection.">
+<title>Nox Lunata · Restoration and Feral Cat Pre-Raid BiS | WoW Forever</title>
+<meta name="description" content="Compare level 60 Restoration and Feral Cat DPS gear for WoW Forever. Find each boss, quest and crafted piece and track both sets.">
 <link rel="icon" href="/favicon.ico">
 <link rel="canonical" href="https://ryangrey.dev/nox-lunata/">
 <link rel="preload" as="image" href="/nox-lunata/glade.webp">
@@ -143,15 +143,39 @@ dialog .slot{margin:8px 0}
  dialog{padding:18px}dialog h2{font-size:24px}.dialogTitle .thumb{width:49px;height:49px}.dialogTitle{gap:12px}
  .origin{font-size:12px}.slotlabel{letter-spacing:1.2px}.actions>*{flex:1;white-space:nowrap}
 }
-@media(max-width:385px){.control select{width:116px}.tab{font-size:12px;padding:0 6px}.brand{font-size:11px}.tick{flex-basis:36px}.utility svg{display:none}.itemname{font-size:15px}}
+@media(max-width:385px){.control select{width:132px;font-size:12px}.tab{font-size:12px;padding:0 6px}.brand{font-size:11px}.tick{flex-basis:36px}.utility svg{display:none}.itemname{font-size:15px}}
+@media(max-width:335px){.toolbar{flex-wrap:wrap;padding:5px 8px 8px}.sections{min-height:35px;width:100%;justify-content:space-around}.control,.control select{width:100%}}
 @media(min-width:1191px) and (max-height:960px){
  .intro{padding:16px 3px 15px}h1{font-size:46px}.mast .wrap{height:54px}
  .stage{padding-top:13px;min-height:0}.slot{min-height:69px}.rack{gap:6px}
  .inspect{padding-top:6px;padding-bottom:6px}.toolbar{min-height:50px}
 }
+.specializations{display:flex;gap:4px;padding:4px;border:1px solid #465e51;border-radius:10px;background:#071712de}
+.specializations a{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 17px;min-height:43px;color:var(--soft);font-size:14px;font-weight:600;white-space:nowrap;border-radius:6px;border:1px solid transparent}
+.specializations a:hover{text-decoration:none;color:var(--type);background:#21382d}
+.specializations svg{height:20px;width:20px}
+#heals[aria-current]{background:#173e30;border-color:#436f58;color:#acf2cd}
+#cat[aria-current]{background:#422a19;border-color:#895932;color:#ffc383}
+body.feral .thumb{background-image:url(/nox-lunata/cat-items.webp)}
+body.feral .kicker,body.feral .desc strong{color:#ffc180}
+body.feral .weapons{grid-template-columns:1fr 1fr}
+body.feral .stage:before{filter:hue-rotate(-38deg) saturate(.92)}
+body.feral .track .done{background:#ffc180}
+@media(max-width:965px){
+ .specializations a{padding:8px 10px;font-size:13px;gap:6px}
+ .specializations svg{height:18px;width:18px}
+}
+@media(max-width:820px){
+ body.feral .weapons{grid-template-columns:1fr}
+ .intro{flex-wrap:wrap;row-gap:14px}.specializations{order:3;width:100%}.specializations a{flex:1}
+}
+@media(max-width:570px){
+ .specializations a{padding:7px 4px;font-size:13px}
+ .intro{gap:10px;padding:13px 0}.specializations a{min-height:38px}
+}
 </style>
 <noscript><style>.toolbar,.track,.toggles,.under,.utility button{display:none}.intro{display:block}#panel{border-radius:12px}.slot{padding-right:10px}</style></noscript>
-<script defer src="/nox-lunata/guide.js"></script>
+<script defer src="/nox-lunata/guide.js?v=2"></script>
 </head>
 <body>
 <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -171,8 +195,12 @@ dialog .slot{margin:8px 0}
 <div>
 <div class="kicker"><svg aria-hidden="true"><use href="#sprig"/></svg>Pre-raid best in slot <i class="gem"></i> Level 60</div>
 <h1>Nox Lunata</h1>
-<div class="desc"><strong>Restoration Druid</strong><i class="gem"></i>High Order Skyborne<i class="gem"></i>Alliance</div>
+<div class="desc"><strong id="specialty">Restoration Druid</strong><i class="gem"></i>High Order Skyborne<i class="gem"></i>Alliance</div>
 </div>
+<nav class="specializations" aria-label="Druid specialization" hidden>
+<a id="heals" href="#restoration" aria-current="page"><svg aria-hidden="true"><use href="#sprig"/></svg>Restoration</a>
+<a id="cat" href="#feral"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3 9 6.4Q12 5 15 6.4L21 3l-1 8 1 3-4 5-5 2-5-2-4-5 1-3Z"/><path d="m6.5 11 3 1.7m8-1.7-3 1.7M10.6 16h2.8L12 17.4Z"/></svg>Feral Cat DPS</a>
+</nav>
 <div class="track"><div class="row"><label id="progress">Collected</label><strong aria-live="polite" id="number">0 <small>/ 17</small></strong></div><div id="pip" role="progressbar" aria-labelledby="progress" aria-valuemin="0" aria-valuemax="17" aria-valuenow="0"></div></div>
 </div>
 <div class="toolbar row">
@@ -221,11 +249,29 @@ dialog .slot{margin:8px 0}
 </div>
 <div class="under"><span>Choose a slot to compare gear. Check a circle to mark it collected.</span><button data-sources>How picks are chosen</button></div>
 <div id="note" role="status"></div>
-<noscript>The recommended list is shown. Enable JavaScript for alternative sets, details and collection tracking.</noscript>
+<noscript>Restoration gear is above. Enable JavaScript to compare guides and track both sets.
+<details><summary>Feral Cat DPS · 16 targets</summary>
+<p><b>Head</b> · Eye of Rend (BoP) · Upper Blackrock Spire · Warchief Rend Blackhand</p>
+<p><b>Neck</b> · Amulet of the Darkmoon (BoP) · Darkmoon Faire · Gelvas Grimegate</p>
+<p><b>Shoulders</b> · Truestrike Shoulders (BoP) · Upper Blackrock Spire · Pyroguard Emberseer</p>
+<p><b>Back</b> · Cape of the Black Baron (BoP) · Stratholme · Undead · Baron Rivendare</p>
+<p><b>Chest</b> · Timbermaw Tunic (BoE) · Crafted · Leatherworking</p>
+<p><b>Wrists</b> · Blackmist Armguards (BoP) · Upper Blackrock Spire · The Beast</p>
+<p><b>Hands</b> · Timbermaw Brawlers (BoE) · Crafted · Leatherworking</p>
+<p><b>Waist</b> · Shifter's Belt (BoP) · Booty Bay · Pix Xizzix</p>
+<p><b>Legs</b> · Warbear Woolies (BoE) · Crafted · Leatherworking</p>
+<p><b>Feet</b> · Swiftwalker Boots (BoP) · Blackrock Depths · Princess Moira Bronzebeard</p>
+<p><b>Ring 1</b> · Don Julio's Band (BoP) · Alterac Valley · Stormpike Guard</p>
+<p><b>Ring 2</b> · Cutthroat's Signet (BoP) · Booty Bay · Pix Xizzix</p>
+<p><b>Trinket 1</b> · Blackhand's Breadth (BoP) · Upper Blackrock Spire · General Drakkisath (quest)</p>
+<p><b>Trinket 2</b> · Behemoth Bones (BoP) · Blackmaw Hold · Blackmaw Behemoth</p>
+<p><b>Two-hand</b> · The Unstoppable Force (BoP) · Alterac Valley · Stormpike Guard</p>
+<p><b>Idol</b> · Idol of the Dream (BoP) · Crafted · Enchanting</p>
+<p><a href="https://www.method.gg/wow-forever/class-guides/feral-dps-druid/bis-gear-and-stats">Method</a> · <a href="https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot?area=bis_0_1">Icy Veins</a> · <a href="https://www.wowhead.com/forever/guide/classes/druid/feral/bis-gear-dps">Wowhead</a></p></details></noscript>
 <footer>
 <p><b>BoE</b> · Binds when equipped &nbsp; / &nbsp; <b>BoP</b> · Binds when picked up. The binding describes the finished item. Tier 0.5 rows show where to farm the base gear.</p>
 <p>Phase 1 · Dec 21, 2026 · Armory portrait shows Nox’s equipped appearance at level 59. The panel shows level 60 targets. Progress saves in this browser.</p>
-<p>Character and item art © Blizzard Entertainment. Fan guide by <a href="/">Ryan Grey</a> · <a href="https://www.method.gg/wow-forever/class-guides/restoration-druid/bis-gear-and-stats">Method</a> · <a href="https://www.icy-veins.com/wow-forever/restoration-druid-healer-pve-gear-best-in-slot?area=bis_0_1">Icy Veins</a> · <a href="https://www.wowhead.com/forever/guide/classes/druid/restoration/bis-gear">Wowhead</a> · <a href="https://forever.warcraftdb.com/">Warcraft DB</a></p>
+<p>Character and item art © Blizzard Entertainment. Fan guide by <a href="/">Ryan Grey</a> · <span id="guideLinks"><a href="https://www.method.gg/wow-forever/class-guides/restoration-druid/bis-gear-and-stats">Method</a> · <a href="https://www.icy-veins.com/wow-forever/restoration-druid-healer-pve-gear-best-in-slot?area=bis_0_1">Icy Veins</a> · <a href="https://www.wowhead.com/forever/guide/classes/druid/restoration/bis-gear">Wowhead</a></span> · <a href="https://forever.warcraftdb.com/">Warcraft DB</a></p>
 </footer>
 </main>
 <dialog id="details" aria-labelledby="dialogHeading">
