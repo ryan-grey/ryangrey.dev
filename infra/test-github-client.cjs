@@ -43,6 +43,20 @@ test('validates nested activity before drawing', () => {
   data.activity.groups = [{summary: 'Created 1 repository', rows: [{links: [{url: 'https://evil.test/', text: 'bad'}], language: '', date: ''}]}];
   assert.throws(() => validate(data));
 });
+test('The gear guide can load only its own client and data, with no changes for adjacent URLs', () => {
+  const context = {};
+  vm.runInNewContext(fs.readFileSync(require.resolve('./cloudfront-security-headers.js'), 'utf8'), context);
+  const policy = uri => context.handler({request:{uri},response:{headers:{}}}).headers['content-security-policy'].value;
+  for (const uri of ['/nox-lunata','/nox-lunata/','/nox-lunata/index.html']) {
+    assert.equal(policy(uri), policy('/404.html')
+      .replace("script-src 'none'", "script-src https://ryangrey.dev/nox-lunata/guide.js; script-src-attr 'none'")
+      .replace("connect-src 'none'", "connect-src https://ryangrey.dev/nox-lunata/gear.json"));
+  }
+  for (const uri of ['/nox-lunata/test','/nox-lunata/guide.js','/nox-lunata/gear.json','/nox-lunata-2/']) {
+    assert.equal(policy(uri),policy('/404.html'));
+  }
+});
+
 test('CSP allows same-origin homepage code without enabling other pages', () => {
   const context = {};
   vm.runInNewContext(fs.readFileSync(require.resolve('./cloudfront-security-headers.js'), 'utf8'), context);

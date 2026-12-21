@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071613">
+<meta name="robots" content="noindex">
+<title>Nox Lunata · Restoration Druid Pre-Raid BiS | WoW Forever</title>
+<meta name="description" content="Compare level 60 Restoration Druid pre-raid gear for WoW Forever. Find every boss, quest and crafted piece and track your collection.">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://ryangrey.dev/nox-lunata/">
+<link rel="preload" as="image" href="/nox-lunata/glade.webp">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#e9c889;--mint:#92e6bd;--line:#304840;--type:#f6efda;--soft:#b2c6bd;--ink:#071310;--serif:Georgia,"Times New Roman",serif;--edge:#88744e}
+body{margin:0;background:radial-gradient(ellipse at 50% 22%,#18372e,transparent 66%),#06110f;color:var(--type);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+button,select,input{font:inherit;color:inherit}button,a,select{touch-action:manipulation}button,select{cursor:pointer}button{padding:0;background:none;border:0}
+a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+[hidden]{display:none!important}svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.defs{position:absolute;width:0;height:0}
+.wrap{width:min(94%,1340px);margin:auto}
+.mast{background:#06120fe8;border-bottom:1px solid #32493c}
+.mast .wrap,.row,.utility,.sections,.toggles,.tab,.control,.desc,.chip,.statline,.brand,.view,.completion,.action,.sourceLink{display:flex;align-items:center}
+.mast .wrap,.row{justify-content:space-between;gap:15px}
+.mast .wrap{height:62px}
+.brand{font:600 17px var(--serif);letter-spacing:1.8px;text-transform:uppercase;gap:13px;color:var(--gold)}
+.crest{width:45px;height:45px;stroke-width:1.7}
+.utility{gap:26px}.utility>*{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--soft)}
+.utility>*:hover{color:var(--gold);text-decoration:none}
+.intro{padding:25px 3px 19px}
+.kicker,.slotlabel,.track label,.mini,.sourceName{font-weight:650;letter-spacing:1.7px;font-size:10.5px;line-height:1.4;text-transform:uppercase}
+.kicker{display:flex;align-items:center;color:var(--mint);gap:9px;font-size:11px;letter-spacing:2.1px}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(40px,4.1vw,60px)/1.14 var(--serif);letter-spacing:-1.8px;color:#faf2dc}
+.desc{gap:10px;color:var(--soft);font-size:14px;margin-top:6px;flex-wrap:wrap}.desc strong{font-weight:550;color:#ffab69}
+.gem{width:4px;height:4px;transform:rotate(45deg);background:var(--edge)}
+.track{width:228px;align-self:center}.track label{color:var(--soft);font-size:11px}
+.track strong{font:normal 26px var(--serif);color:var(--gold)}
+.track small{font:14px system-ui;color:var(--soft)}
+#pip{display:flex;gap:3px;margin-top:10px}#pip span{height:6px;background:#274137;flex:1;border-radius:1px}
+#pip span.done{background:var(--mint);box-shadow:0 0 7px #75edb750}
+.toolbar{border:1px solid #485346;border-bottom-color:var(--edge);background:linear-gradient(to bottom,#142821,#0d1d18);border-radius:13px 13px 0 0;padding:0 15px 0 6px;min-height:55px}
+.sections{gap:6px;align-self:stretch}
+.tab{gap:8px;font-size:14px;color:var(--soft);padding:0 17px;position:relative;font-weight:550}
+.tab[aria-pressed=true]{color:var(--gold);background:linear-gradient(transparent,#deb06a0e)}
+.tab[aria-pressed=true]:after{position:absolute;content:"";height:2px;bottom:-1px;left:10px;right:10px;background:var(--gold);box-shadow:0 0 10px #d7b56480}
+.tab:hover{color:var(--type)}
+.control{gap:12px;color:var(--soft);font-size:13px}
+select,.filters input{background:#091713;border:1px solid #41594c;border-radius:7px;padding:8px 12px;color:var(--type);font-size:14px}
+select{padding-right:30px}
+#panel{position:relative;border:1px solid #796b47;border-top:0;border-radius:0 0 13px 13px;overflow:hidden;isolation:isolate;background:#081711;box-shadow:0 20px 65px #02080670}
+.stage{position:relative;display:grid;grid-template-columns:30% 40% 30%;padding:16px 17px 10px;min-height:545px}
+.stage:before,.stage:after{content:"";position:absolute;inset:0 0 -104px;pointer-events:none;z-index:-2}
+.stage:before{background:url(/nox-lunata/glade.webp) 50% 0/100% 100% no-repeat}
+.stage:after{z-index:-1;background:linear-gradient(90deg,#03100fed,rgba(5,19,16,.7) 23%,transparent 39%,transparent 61%,rgba(5,19,16,.7) 77%,#03100fed),linear-gradient(0deg,#041310 0%,transparent 20%)}
+.rack{display:grid;grid-template-rows:repeat(7,1fr);gap:7px;min-width:0}
+.slot{position:relative;display:flex;background:linear-gradient(110deg,#10231ff7,#0c1c19e8);border:1px solid #354e42;border-radius:7px;align-items:center;min-height:76px;min-width:0;transition:border-color .15s,background .15s;box-shadow:0 2px 6px #03110c4d}
+.slot:hover,.slot:focus-within{border-color:#c5a36a;background:#19352c}
+.slot.collected{border-color:#4a8d6f;background:#112e24f0}
+.inspect{display:flex;align-items:center;flex:1;gap:12px;text-align:left;min-width:0;padding:8px 0 8px 11px;align-self:stretch}
+.thumb{display:block;position:relative;flex:0 0 auto;width:48px;height:48px;border-radius:8px;box-shadow:0 0 0 1px #030d0b,0 0 0 2px var(--quality),0 0 11px var(--bloom);background-image:url(/nox-lunata/equipment.webp);background-size:800% 500%;background-position:var(--tx) var(--ty);overflow:hidden}
+.thumb:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 2px 5px #0009}
+.Rare{--quality:#679ee6;--bloom:#337ac730}.Epic{--quality:#bc8bfa;--bloom:#9e47eb3b}
+.itemmeta{display:flex;flex-direction:column;min-width:0;gap:2px}
+.slotlabel{display:flex;gap:8px;align-items:center;color:#a4c4b6;font-size:10px;letter-spacing:1.5px}
+.bind{font:600 10px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.35px;text-transform:none;color:#bbcad5;background:#39495763;border-radius:3px;padding:1px 5px}
+.BoE{color:#f6d289;background:#775d2a59}
+.itemname{font:600 clamp(15px,1.19vw,17px)/1.21 var(--serif);color:#fcf3dc;overflow-wrap:anywhere}
+.origin{color:var(--soft);font-size:clamp(11px,.91vw,12.5px);line-height:1.28}
+.tick{display:grid;place-items:center;flex:0 0 36px;min-height:44px;align-self:stretch;color:#698478}
+.tick svg{width:21px;height:21px;stroke-width:1.4}
+.tick:hover{color:var(--gold)}
+.tick[aria-pressed=true]{color:var(--mint)}
+.figure{position:relative;min-width:0;isolation:isolate}
+#character{position:absolute;bottom:-22.4%;height:141%;width:auto;left:50%;transform:translateX(-48.8%);filter:drop-shadow(0 0 18px #6ee5bf55) drop-shadow(0 9px 9px #001819aa);pointer-events:none;z-index:1}
+.figure:before{position:absolute;content:"";width:42%;height:4.6%;left:29%;bottom:2.2%;background:radial-gradient(ellipse,#04150fec,transparent 70%);filter:blur(3px)}
+.figure .toggles{position:absolute;z-index:2;top:0;right:3%;background:#081711cd;border:1px solid #8299885c;border-radius:5px;padding:2px}
+.toggles button{color:#c1d0c7;font-size:11px;letter-spacing:.6px;padding:5px 8px;border-radius:4px;font-weight:600}
+.toggles button[aria-pressed=true]{color:var(--type);background:#325247}
+.weapons{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:3px 17px 17px}
+.weapons .slot{background:linear-gradient(125deg,#192925f5,#0b1c19fa);border-color:#685d40}
+.weapons .slot:hover{border-color:var(--gold)}
+.weapons .slot.collected{border-color:var(--mint)}
+.under{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 3px 22px;color:var(--soft);font-size:13px}
+.under button,footer button{color:var(--mint);text-decoration:underline;text-underline-offset:4px}
+footer{border-top:1px solid var(--line);padding:15px 0 26px;font-size:12px;color:#95a99f}
+footer p{margin:4px 0}
+#farm{background:#0c1d18;border:1px solid var(--line);border-top:0;padding:20px 22px;border-radius:0 0 12px 12px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.filters input[type=search]{flex:1;min-width:150px}
+.filters label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--soft)}
+.filters input[type=checkbox]{accent-color:var(--mint);height:16px;width:16px}
+.farmBlock h2{font:normal 23px var(--serif);color:var(--gold);border-bottom:1px solid #395549;padding:24px 0 8px}
+.farmBlock h2 small{color:var(--soft);font:12px system-ui;float:right;padding-top:6px}
+.drops{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.empty{padding:32px 4px;font-size:16px}
+dialog{color:var(--type);background:linear-gradient(150deg,#17372e,#091914 45%);border:1px solid #87734d;border-radius:14px;padding:26px;width:min(560px,94vw);max-height:89dvh;overscroll-behavior:contain;scrollbar-width:thin;box-shadow:0 14px 70px #0009}
+dialog::backdrop{background:#010b09bd;backdrop-filter:blur(4px)}
+body:has(dialog[open]){overflow:hidden}
+#close{width:35px;height:35px;border:1px solid #52685a;display:grid;place-items:center;border-radius:50%}
+.dialogTitle{display:flex;gap:18px;align-items:center;margin:18px 0}
+.dialogTitle .thumb{width:62px;height:62px}
+dialog h2{font:normal 30px/1.14 var(--serif);color:var(--type)}
+dialog h3{font:normal 21px var(--serif);margin:22px 0 8px;color:var(--gold)}
+dialog p{font-size:14px;color:#c0d3ca;line-height:1.56}
+.detailMeta{display:flex;align-items:center;gap:8px;margin-top:7px;color:var(--soft);font-size:13px}
+.statline{gap:7px;flex-wrap:wrap}
+.statline span{font-size:13px;color:#ace6c5;border:1px solid #345f4b;background:#112e24;padding:4px 9px;border-radius:5px}
+.action,.sourceLink{justify-content:center;padding:10px 15px;border-radius:7px;font-weight:550;gap:7px;font-size:14px}
+.action{color:#061812;background:#a3e9c7}.action:hover{background:#c3f7df}
+.sourceLink{border:1px solid #57786a;color:var(--mint)}
+.actions{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+dialog .slot{margin:8px 0}
+.byline{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:14px;border-top:1px solid var(--line);padding-top:11px;font-size:13px}
+.guideRow{padding:14px 0;border-bottom:1px solid var(--line)}.guideRow a{font:20px var(--serif)}
+.guideRow p{margin-top:5px}
+.sub{font-size:13px;color:var(--soft);margin-top:14px}
+#note{font-size:13px;color:var(--gold)}
+@media(min-width:1450px){.slot{min-height:80px}.rack{gap:8px}}
+@media(max-width:1190px){.stage{grid-template-columns:32% 36% 32%;padding:12px}.inspect{gap:9px;padding-left:9px}.tick{flex-basis:31px}.thumb{width:42px;height:42px}.weapons{padding:0 12px 12px}.wrap{width:96%}.slot{min-height:72px}.figure .toggles{right:1%}}
+@media(max-width:965px){.stage{grid-template-columns:34% 32% 34%;padding:8px}.weapons{padding:0 8px 9px;gap:6px}.inspect{gap:8px}.thumb{width:36px;height:36px}.slotlabel{font-size:9px;gap:4px}.figure .toggles{top:auto;bottom:1%;left:50%;right:auto;transform:translateX(-50%)}.itemname{font-size:14px}.tick{flex-basis:28px}.rack{gap:5px}.toolbar{padding-right:8px}.tab{padding:0 12px}.stage:before{background-size:auto 100%}}
+@media(max-width:820px){
+ .wrap{width:94%}.mast .wrap{height:54px}.brand{font-size:14px;gap:8px}.crest{width:34px;height:34px}.utility{gap:17px}.utility>*{font-size:13px}
+ .track{width:133px}.track label{font-size:9px}.track strong{font-size:21px}.track .row{gap:6px}#pip{gap:2px}
+ .intro{padding:19px 0 14px}.kicker{font-size:10px}.desc{font-size:12px;gap:6px}
+ .stage{display:flex;flex-direction:column;gap:8px;padding:0 10px 10px}
+ .stage:before,.stage:after{display:none}
+ .figure{order:-1;height:clamp(328px,80vw,430px);margin:0 -10px;overflow:hidden;background:linear-gradient(transparent 84%,#081711),url(/nox-lunata/glade.webp) 50% 20%/cover}
+ #character{height:132%;bottom:-10%}.figure:before{bottom:13%;width:30%}
+ .figure .toggles{top:10px;right:10px;left:auto;bottom:auto;transform:none}
+ .rack{display:contents}
+ .weapons,.drops{display:grid;grid-template-columns:1fr;gap:8px;padding:0 10px 10px}
+ .drops{padding:0}
+ .inspect{gap:13px;padding:10px 0 10px 12px}.thumb{width:45px;height:45px}.itemname{font-size:17px}.origin{font-size:13px}
+ .tick{flex-basis:44px}.slotlabel{gap:9px;font-size:10px}
+ .under{flex-wrap:wrap}.control span{display:none}.tab{font-size:13px;padding:0 10px}select{padding:9px 7px;font-size:13px}
+ .toolbar{gap:5px;min-height:51px}.sections{gap:0}#farm{padding:12px}.filters{gap:10px}.filters input[type=search]{flex-basis:100%;font-size:16px}
+}
+@media(max-width:570px){
+ .brand{font-size:12px;letter-spacing:1.1px}.utility{gap:13px}.utility>*{gap:5px;font-size:12px}.utility svg{width:15px}
+ .intro{align-items:flex-start;flex-direction:column;gap:13px}.intro h1{font-size:41px}.intro .track{width:100%;display:flex;gap:12px;align-items:center}.track strong{font:600 14px system-ui}.track .row{flex-shrink:0}.track label{font-size:10px}#pip{flex:1;margin:0}
+ .tab{padding:0 8px}.tab svg{display:none}.control select{width:134px}.desc{line-height:1.25}.figure{background-size:auto 100%}
+ dialog{padding:18px}dialog h2{font-size:24px}.dialogTitle .thumb{width:49px;height:49px}.dialogTitle{gap:12px}
+ .origin{font-size:12px}.slotlabel{letter-spacing:1.2px}.actions>*{flex:1;white-space:nowrap}
+}
+@media(max-width:385px){.control select{width:116px}.tab{font-size:12px;padding:0 6px}.brand{font-size:11px}.tick{flex-basis:36px}.utility svg{display:none}.itemname{font-size:15px}}
+@media(min-width:1191px) and (max-height:960px){
+ .intro{padding:16px 3px 15px}h1{font-size:46px}.mast .wrap{height:54px}
+ .stage{padding-top:13px;min-height:0}.slot{min-height:69px}.rack{gap:6px}
+ .inspect{padding-top:6px;padding-bottom:6px}.toolbar{min-height:50px}
+}
+</style>
+<noscript><style>.toolbar,.track,.toggles,.under,.utility button{display:none}.intro{display:block}#panel{border-radius:12px}.slot{padding-right:10px}</style></noscript>
+<script defer src="/nox-lunata/guide.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="sprig" viewBox="0 0 24 24"><path d="M3 21 15 9M6 18C0 5 15 5 21 2c-2 6 2 20-15 16ZM9 15v-5m3 2h5"/></symbol>
+<symbol id="open" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 9 15m0-10H4v15h15v-5"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.7M3 12h.7M3 19h.7" stroke-width="2.1"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m6 12 4 4 8-8" stroke-width="2.2"/></symbol>
+<symbol id="antler" viewBox="0 0 30 60"><path d="M30 53C21 45 18 37 17 28S8 13 13 3M16 24C7 23 3 17 4 9M20 39C10 37 4 30 3 23M16 20Q22 15 21 8M22 43Q9 47 4 39Q16 36 22 43Z"/></symbol>
+</defs></svg>
+<nav class="mast" aria-label="Resources"><div class="wrap row">
+<div class="brand"><svg class="crest" viewBox="0 0 60 60" aria-hidden="true"><use href="#antler" width="30" height="60"/><use href="#antler" width="30" height="60" transform="translate(60) scale(-1 1)"/><path d="M24 22Q30 29 36 22C39 33 21 33 24 22Z" fill="currentColor"/><path d="m30 4 2 7-2 6-2-6Z" fill="currentColor"/><path d="m30 35 3 5-3 6-3-6Z"/></svg>WoW Forever</div>
+<div class="utility"><button data-sources><svg aria-hidden="true"><use href="#book"/></svg>Sources</button><a href="https://worldofwarcraft.blizzard.com/en-us/forever/us/armory/character/nox-lunata" target="_blank" rel="noopener">Armory <svg aria-hidden="true"><use href="#open"/></svg></a></div></div></nav>
+<main class="wrap">
+<div class="row intro">
+<div>
+<div class="kicker"><svg aria-hidden="true"><use href="#sprig"/></svg>Pre-raid best in slot <i class="gem"></i> Level 60</div>
+<h1>Nox Lunata</h1>
+<div class="desc"><strong>Restoration Druid</strong><i class="gem"></i>High Order Skyborne<i class="gem"></i>Alliance</div>
+</div>
+<div class="track"><div class="row"><label id="progress">Collected</label><strong aria-live="polite" id="number">0 <small>/ 17</small></strong></div><div id="pip" role="progressbar" aria-labelledby="progress" aria-valuemin="0" aria-valuemax="17" aria-valuenow="0"></div></div>
+</div>
+<div class="toolbar row">
+<div class="sections">
+<button class="tab" id="armour" aria-pressed="true" aria-controls="panel"><svg aria-hidden="true"><use href="#grid"/></svg>Gear panel</button>
+<button class="tab" id="route" aria-pressed="false" aria-controls="farm"><svg aria-hidden="true"><use href="#list"/></svg>Farm list</button>
+</div>
+<label class="control"><span>Gear list</span><select id="preset" aria-label="Gear list"><option value="main">Recommended</option><option value="0">Method</option><option value="1">Icy Veins</option><option value="2">Wowhead</option><option value="custom" hidden>My picks</option></select></label>
+</div>
+<div id="panel">
+<div class="stage">
+<div class="rack" id="left">
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=252561"><span class="thumb Epic" style="--tx:85.71428571428571%;--ty:25%"></span><span class="itemmeta"><span class="slotlabel">Head<span class="bind BoE">BoE</span></span><span class="itemname">Living Crown</span><span class="origin">Crafted · Leatherworking</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=18723"><span class="thumb Rare" style="--tx:100%;--ty:25%"></span><span class="itemmeta"><span class="slotlabel">Neck<span class="bind BoP">BoP</span></span><span class="itemname">Animated Chain Necklace</span><span class="origin">Stratholme · Undead · Ramstein the Gorger</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=14139"><span class="thumb Rare" style="--tx:100%;--ty:75%"></span><span class="itemmeta"><span class="slotlabel">Shoulders<span class="bind BoE">BoE</span></span><span class="itemname">Mooncloth Shoulders</span><span class="origin">Crafted · Tailoring</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=18510"><span class="thumb Epic" style="--tx:100%;--ty:50%"></span><span class="itemmeta"><span class="slotlabel">Back<span class="bind BoE">BoE</span></span><span class="itemname">Hide of the Wild</span><span class="origin">Crafted · Leatherworking</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=13346"><span class="thumb Rare" style="--tx:100%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Chest<span class="bind BoP">BoP</span></span><span class="itemname">Robes of the Exalted</span><span class="origin">Stratholme · Undead · Baron Rivendare</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=226782"><span class="thumb Rare" style="--tx:71.42857142857143%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Wrists · Tier 0.5<span class="bind BoP">BoP</span></span><span class="itemname">Feralheart Bindings</span><span class="origin">Scholomance / Stratholme · Trash mobs</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=226784"><span class="thumb Epic" style="--tx:42.857142857142854%;--ty:25%"></span><span class="itemmeta"><span class="slotlabel">Hands · Tier 0.5<span class="bind BoP">BoP</span></span><span class="itemname">Feralheart Gauntlets</span><span class="origin">Stratholme · Live · The Unforgiven</span></span></a></div>
+</div>
+<div class="figure"><img id="character" src="/nox-lunata/character.webp" alt="Nox Lunata wearing her Armory gear, rendered by Blizzard" fetchpriority="high">
+<div class="toggles" aria-label="Armory render"><button id="hd" aria-pressed="true">HD</button><button id="sd" aria-pressed="false">Classic</button></div>
+</div>
+<div class="rack" id="right">
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=14553"><span class="thumb Epic" style="--tx:14.285714285714286%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Waist<span class="bind BoE">BoE</span></span><span class="itemname">Sash of Mercy</span><span class="origin">World drop · Random high-level loot</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=226787"><span class="thumb Rare" style="--tx:57.142857142857146%;--ty:75%"></span><span class="itemmeta"><span class="slotlabel">Legs · Tier 0.5<span class="bind BoP">BoP</span></span><span class="itemname">Feralheart Pants</span><span class="origin">Stratholme · Undead · Baron Rivendare</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=226781"><span class="thumb Epic" style="--tx:42.857142857142854%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Feet · Tier 0.5<span class="bind BoP">BoP</span></span><span class="itemname">Feralheart Sandals</span><span class="origin">Lower Blackrock Spire · Mother Smolderweb</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=16058"><span class="thumb Rare" style="--tx:42.857142857142854%;--ty:50%"></span><span class="itemmeta"><span class="slotlabel">Ring 1 · Quest<span class="bind BoP">BoP</span></span><span class="itemname">Fordring's Seal</span><span class="origin">Western Plaguelands · In Dreams</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=272407"><span class="thumb Rare" style="--tx:71.42857142857143%;--ty:50%"></span><span class="itemmeta"><span class="slotlabel">Ring 2<span class="bind BoP">BoP</span></span><span class="itemname">Blessed Band of Light</span><span class="origin">Booty Bay · Pix Xizzix</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=272439"><span class="thumb Rare" style="--tx:71.42857142857143%;--ty:100%"></span><span class="itemmeta"><span class="slotlabel">Trinket 1<span class="bind BoP">BoP</span></span><span class="itemname">Serenity Field</span><span class="origin">Booty Bay · Pix Xizzix</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=18470"><span class="thumb Rare" style="--tx:85.71428571428571%;--ty:50%"></span><span class="itemmeta"><span class="slotlabel">Trinket 2 · Quest<span class="bind BoP">BoP</span></span><span class="itemname">Royal Seal of Eldre'Thalas</span><span class="origin">Dire Maul · Library · The Emerald Dream…</span></span></a></div>
+</div>
+</div>
+<div class="weapons" id="bottom">
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=13360"><span class="thumb Rare" style="--tx:14.285714285714286%;--ty:100%"></span><span class="itemmeta"><span class="slotlabel">Main hand<span class="bind BoP">BoP</span></span><span class="itemname">Gift of the Elven Magi</span><span class="origin">Stratholme · Live · Balnazzar</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=19312"><span class="thumb Epic" style="--tx:14.285714285714286%;--ty:75%"></span><span class="itemmeta"><span class="slotlabel">Off hand<span class="bind BoP">BoP</span></span><span class="itemname">Lei of the Lifegiver</span><span class="origin">Alterac Valley · Stormpike Guard</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=272429"><span class="thumb Rare" style="--tx:28.571428571428573%;--ty:25%"></span><span class="itemmeta"><span class="slotlabel">Idol<span class="bind BoP">BoP</span></span><span class="itemname">Idol of Synthesis</span><span class="origin">Booty Bay · Pix Xizzix</span></span></a></div>
+</div>
+</div>
+<div id="farm" hidden>
+<div class="filters"><input id="lookup" type="search" aria-label="Filter farm list" placeholder="Search item, boss, dungeon or slot">
+<select id="scope" aria-label="Items shown"><option value="picks">Selected set</option><option value="all">Include alternatives</option></select>
+<select id="binding" aria-label="Binding"><option value="any">All bindings</option><option value="BoE">BoE only</option><option value="BoP">BoP only</option></select>
+<label><input type="checkbox" id="needed">Still needed</label></div>
+<div id="farmed"></div>
+</div>
+<div class="under"><span>Choose a slot to compare gear. Check a circle to mark it collected.</span><button data-sources>How picks are chosen</button></div>
+<div id="note" role="status"></div>
+<noscript>The recommended list is shown. Enable JavaScript for alternative sets, details and collection tracking.</noscript>
+<footer>
+<p><b>BoE</b> · Binds when equipped &nbsp; / &nbsp; <b>BoP</b> · Binds when picked up. The binding describes the finished item. Tier 0.5 rows show where to farm the base gear.</p>
+<p>Phase 1 · Dec 21, 2026 · Armory portrait shows Nox’s equipped appearance at level 59. The panel shows level 60 targets. Progress saves in this browser.</p>
+<p>Character and item art © Blizzard Entertainment. Fan guide by <a href="/">Ryan Grey</a> · <a href="https://www.method.gg/wow-forever/class-guides/restoration-druid/bis-gear-and-stats">Method</a> · <a href="https://www.icy-veins.com/wow-forever/restoration-druid-healer-pve-gear-best-in-slot?area=bis_0_1">Icy Veins</a> · <a href="https://www.wowhead.com/forever/guide/classes/druid/restoration/bis-gear">Wowhead</a> · <a href="https://forever.warcraftdb.com/">Warcraft DB</a></p>
+</footer>
+</main>
+<dialog id="details" aria-labelledby="dialogHeading">
+<div class="row"><span id="kind" class="kicker"></span><button id="close" aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+<div id="content"></div>
+</dialog>
+</body></html>

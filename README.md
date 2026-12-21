@@ -199,7 +199,7 @@ object-src 'none'; base-uri 'none'; form-action 'none';
 frame-ancestors 'none'; upgrade-insecure-requests
 ```
 
-This policy applies only to `/` and `/index.html`. It allows the site's own contribution script and JSON feed while blocking inline scripts, inline event handlers, `eval`, and third-party scripts or data requests. Other pages retain `script-src 'none'` and `connect-src 'none'`. Activity labels are inserted as text rather than HTML, and links are restricted to GitHub.
+This policy applies only to `/` and `/index.html`. It allows the site's own contribution script and JSON feed while blocking inline scripts, inline event handlers, `eval`, and third-party scripts or data requests. The gear guide at `/nox-lunata/` permits only its own `guide.js` and `gear.json` using exact HTTPS paths. All other pages retain `script-src 'none'` and `connect-src 'none'`. The homepage inserts activity labels as text and restricts activity links to GitHub.
 
 Two judgement calls are worth stating outright:
 

@@ -1,0 +1,784 @@
+{
+  "guides": [
+    "https://www.method.gg/wow-forever/class-guides/restoration-druid/bis-gear-and-stats",
+    "https://www.icy-veins.com/wow-forever/restoration-druid-healer-pve-gear-best-in-slot?area=bis_0_1",
+    "https://www.wowhead.com/forever/guide/classes/druid/restoration/bis-gear"
+  ],
+  "slots": [
+    {
+      "slot": "Head",
+      "worn": "Wanderer's Hat of the Prophet",
+      "picks": [
+        252561,
+        252561,
+        252561
+      ],
+      "other": [
+        226786
+      ]
+    },
+    {
+      "slot": "Neck",
+      "worn": "Dragon's Eye",
+      "picks": [
+        18723,
+        18723,
+        18723
+      ],
+      "other": [
+        13960
+      ]
+    },
+    {
+      "slot": "Shoulders",
+      "worn": "Swashbuckler's Shoulderpads of the Prophet",
+      "picks": [
+        14139,
+        14139,
+        226785
+      ],
+      "other": []
+    },
+    {
+      "slot": "Back",
+      "worn": "Nightshade Cloak of the Prophet",
+      "picks": [
+        18510,
+        18510,
+        18510
+      ],
+      "other": [
+        272413
+      ]
+    },
+    {
+      "slot": "Chest",
+      "worn": "Wanderer's Armor of the Prophet",
+      "picks": [
+        13346,
+        13346,
+        12462
+      ],
+      "other": [
+        22272
+      ]
+    },
+    {
+      "slot": "Wrists",
+      "worn": "Mighty Armsplints of the Prophet",
+      "picks": [
+        19595,
+        226782,
+        226782
+      ],
+      "other": [
+        13208
+      ]
+    },
+    {
+      "slot": "Hands",
+      "worn": "Nightshade Gloves of the Prophet",
+      "picks": [
+        226784,
+        226784,
+        226784
+      ],
+      "other": [
+        12554
+      ]
+    },
+    {
+      "slot": "Waist",
+      "worn": "Mighty Girdle of the Prophet",
+      "picks": [
+        14553,
+        14553,
+        14553
+      ],
+      "other": [
+        19047
+      ]
+    },
+    {
+      "slot": "Legs",
+      "worn": "Rainstrider Leggings",
+      "picks": [
+        226787,
+        11841,
+        16694
+      ],
+      "other": []
+    },
+    {
+      "slot": "Feet",
+      "worn": "Nightshade Boots of the Prophet",
+      "picks": [
+        226781,
+        226781,
+        226781
+      ],
+      "other": [
+        13282,
+        18507
+      ]
+    },
+    {
+      "slot": "Ring 1",
+      "worn": "Arctic Ring of the Prophet",
+      "picks": [
+        16058,
+        16058,
+        22334
+      ],
+      "other": [
+        13178
+      ]
+    },
+    {
+      "slot": "Ring 2",
+      "worn": "Swamp Ring of the Prophet",
+      "picks": [
+        272407,
+        272407,
+        272407
+      ],
+      "other": []
+    },
+    {
+      "slot": "Trinket 1",
+      "worn": "Golden Banana",
+      "picks": [
+        272439,
+        272439,
+        272439
+      ],
+      "other": []
+    },
+    {
+      "slot": "Trinket 2",
+      "worn": "Argent Dawn Commission",
+      "picks": [
+        18470,
+        18470,
+        19288
+      ],
+      "other": [
+        18371
+      ]
+    },
+    {
+      "slot": "Main hand",
+      "worn": "Painbringer of the Prophet",
+      "picks": [
+        13360,
+        13360,
+        13360
+      ],
+      "other": [
+        18491
+      ]
+    },
+    {
+      "slot": "Off hand",
+      "worn": "Two-handed weapon equipped",
+      "picks": [
+        19312,
+        19312,
+        19312
+      ],
+      "other": [
+        15805
+      ]
+    },
+    {
+      "slot": "Idol",
+      "worn": "Idol of Shifting Tides",
+      "picks": [
+        279250,
+        272429,
+        272429
+      ],
+      "other": []
+    }
+  ],
+  "items": {
+    "11841": {
+      "name": "Senior Designer's Pantaloons",
+      "icon": 29,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Blackrock Depths",
+      "from": "Fineous Darkvire",
+      "type": "Boss",
+      "stats": [
+        "+37 healing",
+        "+7 Intellect",
+        "+18 Spirit",
+        "+8 Stamina"
+      ],
+      "note": "Find Fineous in the Hall of Crafting. This direct drop is the Icy Veins legs pick."
+    },
+    "12462": {
+      "name": "Embrace of the Wind Serpent",
+      "icon": 8,
+      "quality": "Epic",
+      "bind": "BoP",
+      "location": "Sunken Temple",
+      "from": "Avatar of Hakkar",
+      "type": "Boss",
+      "stats": [
+        "+33 healing",
+        "+10 Intellect",
+        "+30 Spirit"
+      ],
+      "note": "Run the Hakkar summoning event in the Temple of Atal’Hakkar. Bring a party member with the egg or summoning scroll."
+    },
+    "12554": {
+      "name": "Hands of the Exalted Herald",
+      "icon": 12,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Blackrock Depths",
+      "from": "Princess Moira Bronzebeard",
+      "type": "Boss",
+      "stats": [
+        "+31 healing",
+        "+13 Intellect",
+        "+12 Spirit"
+      ],
+      "note": "Run to the throne room for the Emperor and Moira encounter. Agree with the group to kill Moira for her gloves before pulling."
+    },
+    "13178": {
+      "name": "Rosewine Circle",
+      "icon": 20,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Lower Blackrock Spire",
+      "from": "Urok Doomhowl",
+      "type": "Summon",
+      "stats": [
+        "+24 healing",
+        "+6 MP5"
+      ],
+      "note": "Complete the Urok challenge in the ogre area and loot Urok. Confirm your group will do the optional event."
+    },
+    "13208": {
+      "name": "Bleak Howler Armguards",
+      "icon": 4,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Lower Blackrock Spire",
+      "from": "Gizrul the Slavener",
+      "type": "Boss",
+      "stats": [
+        "+15 healing",
+        "+9 Intellect",
+        "+14 Spirit"
+      ],
+      "note": "Defeat Halycon and stay for Gizrul. These armguards drop directly from Gizrul."
+    },
+    "13282": {
+      "name": "Ogreseer Tower Boots",
+      "icon": 2,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Lower Blackrock Spire",
+      "from": "Spirestone Lord Magus",
+      "type": "Boss",
+      "stats": [
+        "+26 healing",
+        "+13 Intellect",
+        "+13 Spirit"
+      ],
+      "note": "Check the ogre area for this rare spawn. His appearance is not guaranteed."
+    },
+    "13346": {
+      "name": "Robes of the Exalted",
+      "icon": 7,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Stratholme · Undead",
+      "from": "Baron Rivendare",
+      "type": "Boss",
+      "stats": [
+        "+40 healing",
+        "+8 Intellect",
+        "+25 Spirit"
+      ],
+      "note": "Clear the ziggurats and finish the service side. The robes drop from the Baron himself."
+    },
+    "13360": {
+      "name": "Gift of the Elven Magi",
+      "icon": 33,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Stratholme · Live",
+      "from": "Balnazzar",
+      "type": "Boss",
+      "stats": [
+        "+135 healing",
+        "+10 Intellect",
+        "+7 Spirit",
+        "+6 Stamina"
+      ],
+      "note": "Grand Crusader Dathrohan transforms into Balnazzar during the final Scarlet Bastion fight. Both names refer to the same encounter."
+    },
+    "13960": {
+      "name": "Heart of the Fiend",
+      "icon": 26,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Scholomance",
+      "from": "Kirtonos the Herald",
+      "type": "Boss",
+      "stats": [
+        "+22 healing",
+        "+10 Spirit",
+        "+10 Stamina"
+      ],
+      "note": "Bring Blood of Innocents to the porch brazier to summon Kirtonos. This necklace comes from the boss."
+    },
+    "14139": {
+      "name": "Mooncloth Shoulders",
+      "icon": 31,
+      "quality": "Rare",
+      "bind": "BoE",
+      "location": "Crafted",
+      "from": "Tailoring",
+      "type": "Craft",
+      "stats": [
+        "+37 healing",
+        "+11 Spirit",
+        "+9 Stamina"
+      ],
+      "note": "Commission a tailor or check the auction house for the completed shoulders."
+    },
+    "14553": {
+      "name": "Sash of Mercy",
+      "icon": 1,
+      "quality": "Epic",
+      "bind": "BoE",
+      "location": "World drop",
+      "from": "Random high-level loot",
+      "type": "World drop",
+      "stats": [
+        "+53 healing",
+        "+12 Spirit",
+        "+14 Stamina"
+      ],
+      "note": "There is no single target boss. Search the auction house for the belt or watch high-level drops."
+    },
+    "15805": {
+      "name": "Penelope's Rose",
+      "icon": 25,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Scholomance",
+      "from": "Kirtonos the Herald",
+      "type": "Quest",
+      "stats": [
+        "+22 healing",
+        "+11 Intellect",
+        "+10 Spirit"
+      ],
+      "note": "Complete Eva Sarkhoff’s quests through Krastinov’s Bag of Horrors. Use the Blood of Innocents at the porch brazier. Defeat Kirtonos and choose the rose from Eva."
+    },
+    "16058": {
+      "name": "Fordring's Seal",
+      "icon": 19,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Western Plaguelands",
+      "from": "In Dreams",
+      "type": "Quest",
+      "stats": [
+        "+37 healing",
+        "+6 Intellect",
+        "+5 Stamina"
+      ],
+      "note": "Finish Tirion Fordring’s chain. It starts in Eastern Plaguelands and includes recovering the painting in Archivist Galford’s room on the Live side of Stratholme. Choose the ring at the end."
+    },
+    "16694": {
+      "name": "Devout Skirt",
+      "icon": 28,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Stratholme · Undead",
+      "from": "Baron Rivendare",
+      "type": "Boss",
+      "stats": [
+        "+24 healing",
+        "+18 healing",
+        "+15 Intellect",
+        "+23 Spirit",
+        "+12 Stamina",
+        "+8 MP5"
+      ],
+      "note": "Defeat the Baron at the end of the service side. This is Wowhead’s cloth option for the leg slot."
+    },
+    "18371": {
+      "name": "Mindtap Talisman",
+      "icon": 0,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Dire Maul · West",
+      "from": "Magister Kalendris",
+      "type": "Boss",
+      "stats": [
+        "+6 MP5",
+        "Use · 1,250 mana over 10s"
+      ],
+      "note": "Kill Magister Kalendris in the western wing. Its on-use mana recovery temporarily lowers Intellect."
+    },
+    "18470": {
+      "name": "Royal Seal of Eldre'Thalas",
+      "icon": 22,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Dire Maul · Library",
+      "from": "The Emerald Dream…",
+      "type": "Quest",
+      "stats": [
+        "+22 healing"
+      ],
+      "note": "Obtain the druid book The Emerald Dream, start its quest and turn it in at the Athenaeum in Dire Maul. The book is tradable. The resulting druid trinket binds on pickup."
+    },
+    "18491": {
+      "name": "Lorespinner",
+      "icon": 34,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Dire Maul · East",
+      "from": "Lethtendris",
+      "type": "Quest",
+      "stats": [
+        "+124 healing",
+        "+6 Intellect",
+        "+5 Spirit",
+        "+5 Stamina",
+        "+3 MP5"
+      ],
+      "note": "Pick up Lethtendris’s Web in Feathermoon Stronghold. Loot the web from Lethtendris, then return to Latronicus Moonspear and choose the dagger."
+    },
+    "18507": {
+      "name": "Boots of the Full Moon",
+      "icon": 2,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Dire Maul · North",
+      "from": "Captain Kromcrush",
+      "type": "Boss",
+      "stats": [
+        "+26 healing",
+        "+12 Intellect",
+        "+11 Spirit",
+        "+12 Stamina"
+      ],
+      "note": "Kill Captain Kromcrush for his own loot. A tribute route that leaves him alive will miss the boots."
+    },
+    "18510": {
+      "name": "Hide of the Wild",
+      "icon": 23,
+      "quality": "Epic",
+      "bind": "BoE",
+      "location": "Crafted",
+      "from": "Leatherworking",
+      "type": "Craft",
+      "stats": [
+        "+42 healing",
+        "+10 Intellect",
+        "+8 Stamina"
+      ],
+      "note": "Buy the finished cloak or have it crafted. A Dire Maul pattern is for the leatherworker, not a required run for the wearer."
+    },
+    "18723": {
+      "name": "Animated Chain Necklace",
+      "icon": 15,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Stratholme · Undead",
+      "from": "Ramstein the Gorger",
+      "type": "Boss",
+      "stats": [
+        "+33 healing",
+        "+7 Spirit",
+        "+8 Stamina"
+      ],
+      "note": "Run the service side through the Slaughterhouse. Kill the abominations to bring out Ramstein."
+    },
+    "19047": {
+      "name": "Wisdom of the Timbermaw",
+      "icon": 1,
+      "quality": "Rare",
+      "bind": "BoE",
+      "location": "Crafted",
+      "from": "Tailoring",
+      "type": "Craft",
+      "stats": [
+        "+31 healing",
+        "+14 Intellect",
+        "+9 Spirit"
+      ],
+      "note": "Buy the crafted belt or find a tailor who knows the Timbermaw pattern. The reputation requirement applies to obtaining the recipe."
+    },
+    "19288": {
+      "name": "Darkmoon Card: Blue Dragon",
+      "icon": 27,
+      "quality": "Epic",
+      "bind": "BoP",
+      "location": "Darkmoon Faire",
+      "from": "Beasts Deck",
+      "type": "Quest",
+      "stats": [
+        "3% proc · +150 Spirit for 15s"
+      ],
+      "note": "Collect Ace through Eight of Beasts, assemble the deck and redeem it at the Darkmoon Faire. The cards and deck can be traded before redemption."
+    },
+    "19312": {
+      "name": "Lei of the Lifegiver",
+      "icon": 25,
+      "quality": "Epic",
+      "bind": "BoP",
+      "location": "Alterac Valley",
+      "from": "Stormpike Guard",
+      "type": "Reputation",
+      "stats": [
+        "+37 healing",
+        "+11 Stamina",
+        "+5 MP5"
+      ],
+      "note": "Reach Exalted with Stormpike Guard and purchase the off-hand from an Alliance Alterac Valley supply officer."
+    },
+    "19595": {
+      "name": "Dryad's Wrist Bindings",
+      "icon": 6,
+      "quality": "Epic",
+      "bind": "BoP",
+      "location": "Warsong Gulch",
+      "from": "Silverwing Sentinels",
+      "type": "Reputation",
+      "stats": [
+        "+22 healing",
+        "+8 Intellect",
+        "+7 Spirit",
+        "+8 Stamina"
+      ],
+      "note": "Earn Exalted with the Silverwing Sentinels and buy the level 60 version from Illiyana Moonblaze in Ashenvale."
+    },
+    "22272": {
+      "name": "Forest's Embrace",
+      "icon": 9,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Sunken Temple",
+      "from": "Atal’alarion",
+      "type": "Quest",
+      "stats": [
+        "+44 healing",
+        "+9 Intellect",
+        "+8 Spirit",
+        "+6 MP5"
+      ],
+      "note": "Complete Torwa Pathfinder’s druid chain through Toxic Test. Take A Better Ingredient, loot the Putrid Vine from Atal’alarion and return to Torwa in Un’Goro."
+    },
+    "22334": {
+      "name": "Band of Mending",
+      "icon": 16,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Stratholme · Live",
+      "from": "Jarien and Sothos",
+      "type": "Summon",
+      "stats": [
+        "+31 healing",
+        "+7 Intellect",
+        "+6 Spirit",
+        "+7 Stamina"
+      ],
+      "note": "Use the appropriate Brazier of Invocation in the Scarlet Bastion during the dungeon set chain. Check the encounter’s reward chest."
+    },
+    "226781": {
+      "name": "Feralheart Sandals",
+      "icon": 3,
+      "quality": "Epic",
+      "bind": "BoP",
+      "location": "Lower Blackrock Spire",
+      "from": "Mother Smolderweb",
+      "type": "Tier 0.5",
+      "stats": [
+        "+20 healing",
+        "+13 Intellect",
+        "+20 Spirit",
+        "+11 Stamina",
+        "+2 MP5"
+      ],
+      "note": "Wildheart Boots → Feralheart Sandals. Loot the boots in the spider tunnels, then complete Deliana’s boots, legs and shoulders stage in Ironforge."
+    },
+    "226782": {
+      "name": "Feralheart Bindings",
+      "icon": 5,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Scholomance / Stratholme",
+      "from": "Trash mobs",
+      "type": "Tier 0.5",
+      "stats": [
+        "+18 healing",
+        "+9 Intellect",
+        "+11 Spirit",
+        "+8 Stamina"
+      ],
+      "note": "Wildheart Bracers → Feralheart Bindings. Buy the tradable base bracers or loot them in either dungeon. Take them to Deliana in Ironforge for An Earnest Proposition. The upgraded bindings are BoP."
+    },
+    "226784": {
+      "name": "Feralheart Gauntlets",
+      "icon": 11,
+      "quality": "Epic",
+      "bind": "BoP",
+      "location": "Stratholme · Live",
+      "from": "The Unforgiven",
+      "type": "Tier 0.5",
+      "stats": [
+        "+24 healing",
+        "+11 Intellect",
+        "+18 Spirit",
+        "+10 Stamina"
+      ],
+      "note": "Wildheart Gloves → Feralheart Gauntlets. The base gloves can also be bought on the auction house. Upgrade them with the belt during Deliana’s second stage in Ironforge."
+    },
+    "226785": {
+      "name": "Feralheart Mantle",
+      "icon": 30,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Lower Blackrock Spire",
+      "from": "Gizrul the Slavener",
+      "type": "Tier 0.5",
+      "stats": [
+        "+22 healing",
+        "+13 Intellect",
+        "+12 Spirit",
+        "+12 Stamina"
+      ],
+      "note": "Wildheart Spaulders → Feralheart Mantle. Kill Halycon to bring out Gizrul. Trade the base shoulders in during Deliana’s boots, legs and shoulders stage."
+    },
+    "226786": {
+      "name": "Feralheart Headdress",
+      "icon": 13,
+      "quality": "Epic",
+      "bind": "BoP",
+      "location": "Scholomance",
+      "from": "Darkmaster Gandling",
+      "type": "Tier 0.5",
+      "stats": [
+        "+33 healing",
+        "+17 Intellect",
+        "+16 Spirit",
+        "+16 Stamina",
+        "+1.0 % crit"
+      ],
+      "note": "Wildheart Cowl → Feralheart Headdress. The cowl drops from Gandling. Complete the final helm and chest stage of Deliana’s upgrade chain in Ironforge."
+    },
+    "226787": {
+      "name": "Feralheart Pants",
+      "icon": 28,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Stratholme · Undead",
+      "from": "Baron Rivendare",
+      "type": "Tier 0.5",
+      "stats": [
+        "+31 healing",
+        "+16 Intellect",
+        "+18 Spirit",
+        "+15 Stamina"
+      ],
+      "note": "Wildheart Kilt → Feralheart Pants. Loot the kilt from the Baron, then finish the boots, legs and shoulders stage in Ironforge. This is the fourth Feralheart piece in the recommended set."
+    },
+    "252561": {
+      "name": "Living Crown",
+      "icon": 14,
+      "quality": "Epic",
+      "bind": "BoE",
+      "location": "Crafted",
+      "from": "Leatherworking",
+      "type": "Craft",
+      "stats": [
+        "+73 healing",
+        "+18 Intellect",
+        "+14 Spirit"
+      ],
+      "note": "Have a leatherworker make this crown or buy the finished piece on the auction house."
+    },
+    "272407": {
+      "name": "Blessed Band of Light",
+      "icon": 21,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Booty Bay",
+      "from": "Pix Xizzix",
+      "type": "Vendor",
+      "stats": [
+        "+31 healing",
+        "+8 Spirit",
+        "+10 Stamina"
+      ],
+      "note": "Buy with 75 Tarnished Undermine Reals from the Undermine Trader in Stranglethorn Vale. This ring is unique."
+    },
+    "272413": {
+      "name": "Drape of Recovery",
+      "icon": 24,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Booty Bay",
+      "from": "Pix Xizzix",
+      "type": "Vendor",
+      "stats": [
+        "+31 healing",
+        "+8 Stamina",
+        "+4 MP5"
+      ],
+      "note": "Buy from the Undermine Trader in Stranglethorn Vale with 75 Tarnished Undermine Reals."
+    },
+    "272429": {
+      "name": "Idol of Synthesis",
+      "icon": 10,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Booty Bay",
+      "from": "Pix Xizzix",
+      "type": "Vendor",
+      "stats": [
+        "Swiftmend cooldown −1s per HoT"
+      ],
+      "note": "Buy with 50 Tarnished Undermine Reals from the Undermine Trader in Stranglethorn Vale."
+    },
+    "272439": {
+      "name": "Serenity Field",
+      "icon": 37,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Booty Bay",
+      "from": "Pix Xizzix",
+      "type": "Vendor",
+      "stats": [
+        "+21 healing",
+        "Use · +72 Spirit for 15s"
+      ],
+      "note": "Buy with 125 Tarnished Undermine Reals from the Undermine Trader. Only one Undermine trinket can be equipped at a time."
+    },
+    "279250": {
+      "name": "Idol of Swiftness",
+      "icon": 35,
+      "quality": "Epic",
+      "bind": "BoE",
+      "location": "Crafted",
+      "from": "Enchanting",
+      "type": "Craft",
+      "stats": [
+        "Swiftmend cooldown −3s"
+      ],
+      "note": "Commission an enchanter who knows the formula or look for the completed idol on the auction house."
+    }
+  }
+}
