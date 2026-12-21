@@ -61,6 +61,11 @@ select{padding-right:30px}
 .thumb{display:block;position:relative;flex:0 0 auto;width:48px;height:48px;border-radius:8px;box-shadow:0 0 0 1px #030d0b,0 0 0 2px var(--quality),0 0 11px var(--bloom);background-image:url(/nox-lunata/equipment.webp);background-size:800% 500%;background-position:var(--tx) var(--ty);overflow:hidden}
 .thumb:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 2px 5px #0009}
 .Rare{--quality:#679ee6;--bloom:#337ac730}.Epic{--quality:#bc8bfa;--bloom:#9e47eb3b}
+.Uncommon{--quality:#63c984;--bloom:#35924b42}
+.thumb.extraIcon{background-image:url(/nox-lunata/resto-options.webp);background-size:800% 100%}
+#budget{display:flex;align-items:center;gap:5px 18px;justify-content:space-between;flex-wrap:wrap;padding:9px 17px;background:#0c201a;border:1px solid #43594c;border-top:none;font-size:12px;color:var(--soft)}
+#budget strong{color:var(--gold);font-size:13px;font-variant-numeric:tabular-nums}
+@media(max-width:570px){#budget{padding:8px 10px;font-size:11px}}
 .itemmeta{display:flex;flex-direction:column;min-width:0;gap:2px}
 .slotlabel{display:flex;gap:8px;align-items:center;color:#a4c4b6;font-size:10px;letter-spacing:1.5px}
 .bind{font:600 10px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.35px;text-transform:none;color:#bbcad5;background:#39495763;border-radius:3px;padding:1px 5px}
@@ -175,7 +180,7 @@ body.feral .track .done{background:#ffc180}
 }
 </style>
 <noscript><style>.toolbar,.track,.toggles,.under,.utility button{display:none}.intro{display:block}#panel{border-radius:12px}.slot{padding-right:10px}</style></noscript>
-<script defer src="/nox-lunata/guide.js?v=2"></script>
+<script defer src="/nox-lunata/guide.js?v=3"></script>
 </head>
 <body>
 <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -208,15 +213,16 @@ body.feral .track .done{background:#ffc180}
 <button class="tab" id="armour" aria-pressed="true" aria-controls="panel"><svg aria-hidden="true"><use href="#grid"/></svg>Gear panel</button>
 <button class="tab" id="route" aria-pressed="false" aria-controls="farm"><svg aria-hidden="true"><use href="#list"/></svg>Farm list</button>
 </div>
-<label class="control"><span>Gear list</span><select id="preset" aria-label="Gear list"><option value="main">Recommended</option><option value="0">Method</option><option value="1">Icy Veins</option><option value="2">Wowhead</option><option value="custom" hidden>My picks</option></select></label>
+<label class="control"><span>Gear list</span><select id="preset" aria-label="Gear list"><option value="main">Recommended</option><option value="drops">Dungeon swaps</option><option value="0">Method</option><option value="1">Icy Veins</option><option value="2">Wowhead</option><option value="custom" hidden>My picks</option></select></label>
 </div>
+<div id="budget" aria-live="polite" hidden></div>
 <div id="panel">
 <div class="stage">
 <div class="rack" id="left">
-  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=252561"><span class="thumb Epic" style="--tx:85.71428571428571%;--ty:25%"></span><span class="itemmeta"><span class="slotlabel">Head<span class="bind BoE">BoE</span></span><span class="itemname">Living Crown</span><span class="origin">Crafted · Leatherworking</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=254137"><span class="thumb Uncommon extraIcon" style="--tx:14.285714285714286%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Head<span class="bind BoE">BoE</span></span><span class="itemname">Earthenweave Crown</span><span class="origin">Crafted · Tailoring · 4g 0s 0c</span></span></a></div>
   <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=18723"><span class="thumb Rare" style="--tx:100%;--ty:25%"></span><span class="itemmeta"><span class="slotlabel">Neck<span class="bind BoP">BoP</span></span><span class="itemname">Animated Chain Necklace</span><span class="origin">Stratholme · Undead · Ramstein the Gorger</span></span></a></div>
-  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=14139"><span class="thumb Rare" style="--tx:100%;--ty:75%"></span><span class="itemmeta"><span class="slotlabel">Shoulders<span class="bind BoE">BoE</span></span><span class="itemname">Mooncloth Shoulders</span><span class="origin">Crafted · Tailoring</span></span></a></div>
-  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=18510"><span class="thumb Epic" style="--tx:100%;--ty:50%"></span><span class="itemmeta"><span class="slotlabel">Back<span class="bind BoE">BoE</span></span><span class="itemname">Hide of the Wild</span><span class="origin">Crafted · Leatherworking</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=15061"><span class="thumb Rare extraIcon" style="--tx:100%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Shoulders<span class="bind BoE">BoE</span></span><span class="itemname">Living Shoulders</span><span class="origin">Crafted · Leatherworking · 35g 82s 24c</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=13386?bonus=13054"><span class="thumb Rare extraIcon" style="--tx:57.142857142857146%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Back<span class="bind BoP">BoP</span></span><span class="itemname">Archivist Cape of Healing</span><span class="origin">Stratholme · Live · Archivist Galford</span></span></a></div>
   <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=13346"><span class="thumb Rare" style="--tx:100%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Chest<span class="bind BoP">BoP</span></span><span class="itemname">Robes of the Exalted</span><span class="origin">Stratholme · Undead · Baron Rivendare</span></span></a></div>
   <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=226782"><span class="thumb Rare" style="--tx:71.42857142857143%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Wrists · Tier 0.5<span class="bind BoP">BoP</span></span><span class="itemname">Feralheart Bindings</span><span class="origin">Scholomance / Stratholme · Trash mobs</span></span></a></div>
   <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=226784"><span class="thumb Epic" style="--tx:42.857142857142854%;--ty:25%"></span><span class="itemmeta"><span class="slotlabel">Hands · Tier 0.5<span class="bind BoP">BoP</span></span><span class="itemname">Feralheart Gauntlets</span><span class="origin">Stratholme · Live · The Unforgiven</span></span></a></div>
@@ -225,7 +231,7 @@ body.feral .track .done{background:#ffc180}
 <div class="toggles" aria-label="Armory render"><button id="hd" aria-pressed="true">HD</button><button id="sd" aria-pressed="false">Classic</button></div>
 </div>
 <div class="rack" id="right">
-  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=14553"><span class="thumb Epic" style="--tx:14.285714285714286%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Waist<span class="bind BoE">BoE</span></span><span class="itemname">Sash of Mercy</span><span class="origin">World drop · Random high-level loot</span></span></a></div>
+  <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=19047"><span class="thumb Rare" style="--tx:14.285714285714286%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Waist<span class="bind BoE">BoE</span></span><span class="itemname">Wisdom of the Timbermaw</span><span class="origin">Crafted · Tailoring · 34g 50s 99c</span></span></a></div>
   <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=226787"><span class="thumb Rare" style="--tx:57.142857142857146%;--ty:75%"></span><span class="itemmeta"><span class="slotlabel">Legs · Tier 0.5<span class="bind BoP">BoP</span></span><span class="itemname">Feralheart Pants</span><span class="origin">Stratholme · Undead · Baron Rivendare</span></span></a></div>
   <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=226781"><span class="thumb Epic" style="--tx:42.857142857142854%;--ty:0%"></span><span class="itemmeta"><span class="slotlabel">Feet · Tier 0.5<span class="bind BoP">BoP</span></span><span class="itemname">Feralheart Sandals</span><span class="origin">Lower Blackrock Spire · Mother Smolderweb</span></span></a></div>
   <div class="slot"><a class="inspect" href="https://www.wowhead.com/forever/item=16058"><span class="thumb Rare" style="--tx:42.857142857142854%;--ty:50%"></span><span class="itemmeta"><span class="slotlabel">Ring 1 · Quest<span class="bind BoP">BoP</span></span><span class="itemname">Fordring's Seal</span><span class="origin">Western Plaguelands · In Dreams</span></span></a></div>
@@ -249,7 +255,7 @@ body.feral .track .done{background:#ffc180}
 </div>
 <div class="under"><span>Choose a slot to compare gear. Check a circle to mark it collected.</span><button data-sources>How picks are chosen</button></div>
 <div id="note" role="status"></div>
-<noscript>Restoration gear is above. Enable JavaScript to compare guides and track both sets.
+<noscript>Restoration prices are a US Alliance PvE snapshot from Dec 21, 2026 at 2:32 PM ET. Enable JavaScript to compare guides and track both sets.
 <details><summary>Feral Cat DPS · 16 targets</summary>
 <p><b>Head</b> · Eye of Rend (BoP) · Upper Blackrock Spire · Warchief Rend Blackhand</p>
 <p><b>Neck</b> · Amulet of the Darkmoon (BoP) · Darkmoon Faire · Gelvas Grimegate</p>

@@ -766,8 +766,13 @@
         252561
       ],
       "other": [
+        254137,
+        13102,
+        18490,
         226786
-      ]
+      ],
+      "recommended": 254137,
+      "dungeon": 18490
     },
     {
       "slot": "Neck",
@@ -789,7 +794,12 @@
         14139,
         226785
       ],
-      "other": []
+      "other": [
+        15061,
+        22405
+      ],
+      "recommended": 15061,
+      "dungeon": 22405
     },
     {
       "slot": "Back",
@@ -800,8 +810,12 @@
         18510
       ],
       "other": [
+        13386,
+        276072,
         272413
-      ]
+      ],
+      "recommended": 13386,
+      "dungeon": 13386
     },
     {
       "slot": "Chest",
@@ -848,8 +862,11 @@
         14553
       ],
       "other": [
+        18327,
         19047
-      ]
+      ],
+      "recommended": 19047,
+      "dungeon": 18327
     },
     {
       "slot": "Legs",
@@ -1000,6 +1017,22 @@
       ],
       "note": "Run to the throne room for the Emperor and Moira encounter. Agree with the group to kill Moira for her gloves before pulling."
     },
+    "13102": {
+      "name": "Cassandra's Grace",
+      "icon": 3,
+      "strip": true,
+      "quality": "Rare",
+      "bind": "BoE",
+      "location": "World drop",
+      "from": "Random world loot",
+      "type": "World drop",
+      "stats": [
+        "+44 healing",
+        "+9 Spirit",
+        "+7 Stamina"
+      ],
+      "note": "Trade 9 Spirit for 4 more healing and 7 Stamina compared with Earthenweave Crown. Check the auction house for this world drop."
+    },
     "13178": {
       "name": "Rosewine Circle",
       "icon": 20,
@@ -1075,6 +1108,23 @@
       ],
       "note": "Grand Crusader Dathrohan transforms into Balnazzar during the final Scarlet Bastion fight. Both names refer to the same encounter."
     },
+    "13386": {
+      "name": "Archivist Cape of Healing",
+      "icon": 4,
+      "strip": true,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Stratholme · Live",
+      "from": "Archivist Galford",
+      "type": "Boss",
+      "stats": [
+        "+33 healing",
+        "+4 MP5"
+      ],
+      "note": "Look for the exact “of Healing” suffix. Galford drops several variants of Archivist Cape. Check the bonus before rolling. Soulwoven Drape from Scholomance has fixed stats.",
+      "reference": 2,
+      "bonus": 13054
+    },
     "13960": {
       "name": "Heart of the Fiend",
       "icon": 26,
@@ -1119,6 +1169,24 @@
         "+14 Stamina"
       ],
       "note": "There is no single target boss. Search the auction house for the belt or watch high-level drops."
+    },
+    "15061": {
+      "name": "Living Shoulders",
+      "icon": 7,
+      "strip": true,
+      "quality": "Rare",
+      "bind": "BoE",
+      "location": "Crafted",
+      "from": "Leatherworking",
+      "type": "Craft",
+      "stats": [
+        "+31 healing",
+        "+13 Spirit",
+        "+8 Stamina",
+        "+3 Nature resistance"
+      ],
+      "note": "Buy the crafted shoulders or commission a leatherworker. For a dungeon drop, look for Mantle of the Scarlet Crusade in Stratholme Live.",
+      "reference": 2
     },
     "15805": {
       "name": "Penelope's Rose",
@@ -1168,6 +1236,22 @@
       ],
       "note": "Defeat the Baron at the end of the service side. This is Wowhead’s cloth option for the leg slot."
     },
+    "18327": {
+      "name": "Whipvine Cord",
+      "icon": 0,
+      "strip": true,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Dire Maul · East",
+      "from": "Alzzin the Wildshaper",
+      "type": "Boss",
+      "stats": [
+        "+29 healing",
+        "+9 Intellect",
+        "+6 MP5"
+      ],
+      "note": "Complete the east wing and kill Alzzin. This farmable belt gives 6 mana every five seconds and 2 less healing than Wisdom of the Timbermaw."
+    },
     "18371": {
       "name": "Mindtap Talisman",
       "icon": 0,
@@ -1194,6 +1278,24 @@
         "+22 healing"
       ],
       "note": "Obtain the druid book The Emerald Dream, start its quest and turn it in at the Athenaeum in Dire Maul. The book is tradable. The resulting druid trinket binds on pickup."
+    },
+    "18490": {
+      "name": "Insightful Hood",
+      "icon": 2,
+      "strip": true,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Dire Maul · North",
+      "from": "Cho'Rush the Observer",
+      "type": "Boss",
+      "stats": [
+        "+24 healing",
+        "+1% crit",
+        "+15 Intellect",
+        "+9 Spirit",
+        "+12 Stamina"
+      ],
+      "note": "Kill Cho’Rush during the King Gordok fight. Tell the group you need his loot before a tribute run that leaves him alive."
     },
     "18491": {
       "name": "Lorespinner",
@@ -1349,6 +1451,24 @@
       ],
       "note": "Use the appropriate Brazier of Invocation in the Scarlet Bastion during the dungeon set chain. Check the encounter’s reward chest."
     },
+    "22405": {
+      "name": "Mantle of the Scarlet Crusade",
+      "icon": 6,
+      "strip": true,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Stratholme · Live",
+      "from": "Cannon Master Willey",
+      "type": "Boss",
+      "stats": [
+        "+20 healing",
+        "+12 Intellect",
+        "+12 Spirit",
+        "+11 Stamina"
+      ],
+      "note": "Kill Cannon Master Willey in the Scarlet Bastion. Include Archivist Galford on the same run for a chance at the healing cape.",
+      "reference": 2
+    },
     "226781": {
       "name": "Feralheart Sandals",
       "icon": 3,
@@ -1462,6 +1582,22 @@
       ],
       "note": "Have a leatherworker make this crown or buy the finished piece on the auction house."
     },
+    "254137": {
+      "name": "Earthenweave Crown",
+      "icon": 1,
+      "strip": true,
+      "quality": "Uncommon",
+      "bind": "BoE",
+      "location": "Crafted",
+      "from": "Tailoring",
+      "type": "Craft",
+      "stats": [
+        "+40 healing",
+        "+18 Spirit"
+      ],
+      "note": "A low-cost crafted helm with high Spirit. Search the auction house for the finished crown or commission a tailor. Insightful Hood is a dungeon option if you prefer Intellect and crit.",
+      "reference": 2
+    },
     "272407": {
       "name": "Blessed Band of Light",
       "icon": 21,
@@ -1519,6 +1655,23 @@
       ],
       "note": "Buy with 125 Tarnished Undermine Reals from the Undermine Trader. Only one Undermine trinket can be equipped at a time."
     },
+    "276072": {
+      "name": "Soulwoven Drape",
+      "icon": 5,
+      "strip": true,
+      "quality": "Rare",
+      "bind": "BoP",
+      "location": "Scholomance",
+      "from": "Vectus",
+      "type": "Boss",
+      "stats": [
+        "+20 healing",
+        "+12 Spirit",
+        "+8 Stamina"
+      ],
+      "note": "Kill Vectus in the Viewing Room. This cloak has a fixed healing bonus, so there is no random suffix to chase.",
+      "reference": 2
+    },
     "279250": {
       "name": "Idol of Swiftness",
       "icon": 35,
@@ -1531,6 +1684,21 @@
         "Swiftmend cooldown −3s"
       ],
       "note": "Commission an enchanter who knows the formula or look for the completed idol on the auction house."
+    }
+  },
+  "market": {
+    "date": "Dec 21, 2026 · 2:32 PM ET",
+    "house": "US PvE Alliance",
+    "prices": {
+      "13102": 54999,
+      "14139": 2200000,
+      "14553": 2990000,
+      "15061": 358224,
+      "18510": 1538990,
+      "19047": 345099,
+      "252561": 2690000,
+      "254137": 40000,
+      "279250": 1899900
     }
   }
 }
