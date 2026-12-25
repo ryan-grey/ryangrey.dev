@@ -1,4 +1,985 @@
 {
+  "bear": {
+    "guides": [
+      "https://www.method.gg/wow-forever/class-guides/feral-tank-druid/bis-gear-and-stats",
+      "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot?area=bis_1_1",
+      "https://www.wowhead.com/forever/guide/classes/druid/feral/bis-gear-tank"
+    ],
+    "slots": [
+      {
+        "slot": "Head",
+        "worn": "Wanderer's Hat of the Prophet",
+        "recommended": 226801,
+        "alternative": 13404,
+        "picks": [
+          226801,
+          226801,
+          12587
+        ],
+        "other": [
+          13404,
+          252485
+        ]
+      },
+      {
+        "slot": "Neck",
+        "worn": "Dragon's Eye",
+        "recommended": 275736,
+        "alternative": 22150,
+        "picks": [
+          275736,
+          15411,
+          19491
+        ],
+        "other": [
+          22150
+        ]
+      },
+      {
+        "slot": "Shoulders",
+        "worn": "Swashbuckler's Shoulderpads of the Prophet",
+        "recommended": 226798,
+        "alternative": 12927,
+        "picks": [
+          226798,
+          226798,
+          19058
+        ],
+        "other": [
+          12927
+        ]
+      },
+      {
+        "slot": "Back",
+        "worn": "Nightshade Cloak of the Prophet",
+        "recommended": 18413,
+        "alternative": 272415,
+        "picks": [
+          18413,
+          272414,
+          272414
+        ],
+        "other": [
+          272415
+        ]
+      },
+      {
+        "slot": "Chest",
+        "worn": "Wanderer's Armor of the Prophet",
+        "recommended": 226804,
+        "alternative": 13944,
+        "picks": [
+          226804,
+          252484,
+          15064
+        ],
+        "other": [
+          13944
+        ]
+      },
+      {
+        "slot": "Wrists",
+        "worn": "Mighty Armsplints of the Prophet",
+        "recommended": 226796,
+        "alternative": 12966,
+        "picks": [
+          226796,
+          12966,
+          12966
+        ],
+        "other": []
+      },
+      {
+        "slot": "Hands",
+        "worn": "Nightshade Gloves of the Prophet",
+        "recommended": 226802,
+        "alternative": 13258,
+        "picks": [
+          226802,
+          226802,
+          226802
+        ],
+        "other": [
+          13258
+        ]
+      },
+      {
+        "slot": "Waist",
+        "worn": "Mighty Girdle of the Prophet",
+        "recommended": 226797,
+        "alternative": 13252,
+        "picks": [
+          226797,
+          272396,
+          272396
+        ],
+        "other": [
+          13252
+        ]
+      },
+      {
+        "slot": "Legs",
+        "worn": "Rainstrider Leggings",
+        "recommended": 226799,
+        "alternative": 11821,
+        "picks": [
+          226799,
+          15065,
+          15065
+        ],
+        "other": [
+          11821
+        ]
+      },
+      {
+        "slot": "Feet",
+        "worn": "Nightshade Boots of the Prophet",
+        "recommended": 226803,
+        "alternative": 14641,
+        "picks": [
+          226803,
+          226803,
+          12553
+        ],
+        "other": [
+          14641
+        ]
+      },
+      {
+        "slot": "Ring 1",
+        "worn": "Arctic Ring of the Prophet",
+        "recommended": 260216,
+        "alternative": 17713,
+        "picks": [
+          260216,
+          19325,
+          17713
+        ],
+        "other": []
+      },
+      {
+        "slot": "Ring 2",
+        "worn": "Swamp Ring of the Prophet",
+        "recommended": 15855,
+        "alternative": 11669,
+        "picks": [
+          15855,
+          272408,
+          272408
+        ],
+        "other": [
+          11669
+        ]
+      },
+      {
+        "slot": "Trinket 1",
+        "worn": "Golden Banana",
+        "recommended": 14557,
+        "alternative": 13965,
+        "picks": [
+          10418,
+          13965,
+          13965
+        ],
+        "other": [
+          14557
+        ]
+      },
+      {
+        "slot": "Trinket 2",
+        "worn": "Argent Dawn Commission",
+        "recommended": 272437,
+        "alternative": 17759,
+        "picks": [
+          272437,
+          272437,
+          272437
+        ],
+        "other": [
+          17759,
+          18370,
+          22321
+        ]
+      },
+      {
+        "slot": "Two-hand",
+        "worn": "Painbringer of the Prophet",
+        "recommended": 18531,
+        "alternative": 280059,
+        "picks": [
+          18531,
+          280059,
+          280059
+        ],
+        "other": []
+      },
+      {
+        "slot": "Idol",
+        "worn": "Idol of Shifting Tides",
+        "recommended": 23198,
+        "alternative": 272428,
+        "picks": [
+          23198,
+          23198,
+          23198
+        ],
+        "other": [
+          272428
+        ]
+      }
+    ],
+    "items": {
+      "10418": {
+        "name": "Glimmering Mithril Insignia",
+        "icon": 40,
+        "quality": "Uncommon",
+        "bind": "BoP",
+        "location": "Blacksmithing",
+        "from": "Did You Lose This?",
+        "type": "Quest",
+        "stats": [
+          "+100 armor",
+          "Use · fear immunity and +10 all resistances"
+        ],
+        "note": "Requires Blacksmithing 225. Complete the Mithril Order chain. Choose another trinket if you do not have the profession."
+      },
+      "11669": {
+        "name": "Naglering",
+        "icon": 27,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Blackrock Depths",
+        "from": "Golem Lord Argelmach",
+        "type": "Boss",
+        "stats": [
+          "+60 armor",
+          "+10 Stamina",
+          "+5 Defense",
+          "3 Arcane damage when struck"
+        ],
+        "note": "Kill Argelmach in the Manufactory. The damage return is especially useful when tanking groups of melee enemies."
+      },
+      "11821": {
+        "name": "Warstrife Leggings",
+        "icon": 24,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Blackrock Depths",
+        "from": "General Angerforge",
+        "type": "Boss",
+        "stats": [
+          "144 armor",
+          "+8 Strength",
+          "+7 Agility",
+          "+22 Stamina",
+          "+7 Defense",
+          "+1% dodge"
+        ],
+        "note": "Add General Angerforge to the route before heading for the throne room. A strong defensive option before the Tier 0.5 legs."
+      },
+      "12553": {
+        "name": "Swiftwalker Boots",
+        "icon": 45,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Blackrock Depths",
+        "from": "Princess Moira Bronzebeard",
+        "type": "Boss",
+        "stats": [
+          "+5 Strength",
+          "+21 Agility",
+          "+8 Stamina"
+        ],
+        "note": "Run to the throne room for the Emperor and Moira encounter. Agree with your party on killing Moira before the pull."
+      },
+      "12587": {
+        "name": "Eye of Rend",
+        "icon": 32,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Upper Blackrock Spire",
+        "from": "Warchief Rend Blackhand",
+        "type": "Boss",
+        "stats": [
+          "+15 Strength",
+          "+0.5% hit",
+          "+1.5% crit",
+          "+17 Stamina"
+        ],
+        "note": "Clear the arena waves and defeat Rend. Truestrike Shoulders and Blackmist Armguards are on the same Upper Spire route."
+      },
+      "12927": {
+        "name": "Truestrike Shoulders",
+        "icon": 18,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Upper Blackrock Spire",
+        "from": "Pyroguard Emberseer",
+        "type": "Boss",
+        "stats": [
+          "+24 attack power",
+          "+1.5% hit",
+          "+10 Stamina"
+        ],
+        "note": "Free Emberseer from the incarcerators and defeat him. The hit bonus is useful while gearing up for level 60 raids."
+      },
+      "12966": {
+        "name": "Blackmist Armguards",
+        "icon": 21,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Upper Blackrock Spire",
+        "from": "The Beast",
+        "type": "Boss",
+        "stats": [
+          "+5 Strength",
+          "+1% hit",
+          "+13 Stamina"
+        ],
+        "note": "Kill The Beast in the Furnace on your way to General Drakkisath. These bracers are a direct drop."
+      },
+      "13252": {
+        "name": "Cloudrunner Girdle",
+        "icon": 23,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Lower Blackrock Spire",
+        "from": "Quartermaster Zigris",
+        "type": "Boss",
+        "stats": [
+          "95 armor",
+          "+120 bonus armor",
+          "+13 Strength",
+          "+14 Agility"
+        ],
+        "note": "Defeat Quartermaster Zigris. The extra armor makes this a practical alternative while working on the Feralheart Waistguard."
+      },
+      "13258": {
+        "name": "Slaghide Gauntlets",
+        "icon": 22,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Lower Blackrock Spire",
+        "from": "Urok Doomhowl",
+        "type": "Summon",
+        "stats": [
+          "107 armor",
+          "+100 bonus armor",
+          "Random suffix"
+        ],
+        "note": "Do the Urok event on the ogre platform. Check the suffix before rolling. Look for Stamina or a mix of Stamina and Agility."
+      },
+      "13404": {
+        "name": "Mask of the Unforgiven",
+        "icon": 16,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Stratholme · Live",
+        "from": "The Unforgiven",
+        "type": "Boss",
+        "stats": [
+          "132 armor",
+          "+13 Stamina",
+          "+6 Defense",
+          "+2% hit",
+          "+1% crit"
+        ],
+        "note": "The hit and Defense make this a useful starting helm. The Unforgiven can also drop Wildheart Gloves."
+      },
+      "13944": {
+        "name": "Tombstone Breastplate",
+        "icon": 20,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Scholomance",
+        "from": "Darkmaster Gandling",
+        "type": "Boss",
+        "stats": [
+          "+12 Strength",
+          "+2% crit",
+          "+12 Stamina"
+        ],
+        "note": "Defeat the final boss in Scholomance after clearing the side rooms. The chest drops directly from Gandling."
+      },
+      "13965": {
+        "name": "Blackhand's Breadth",
+        "icon": 12,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Upper Blackrock Spire",
+        "from": "General Drakkisath’s Demise",
+        "type": "Quest",
+        "stats": [
+          "+1% crit",
+          "Use · +5% crit vs target for 20s"
+        ],
+        "note": "Choose this trinket for General Drakkisath’s Demise. It competes with Mark of Tyranny. Activate it when building threat on one target."
+      },
+      "14557": {
+        "name": "The Lion Horn of Stormwind",
+        "icon": 46,
+        "quality": "Epic",
+        "bind": "BoE",
+        "location": "World drop",
+        "from": "Auction House",
+        "type": "World drop",
+        "stats": [
+          "+8 Defense",
+          "Chance on hit taken · +725 party armor"
+        ],
+        "note": "A tradable defensive trinket with a chance to grant party armor when struck. Compare its price with your available alternatives before buying."
+      },
+      "14641": {
+        "name": "Cadaverous Walkers",
+        "icon": 25,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Scholomance",
+        "from": "Final chamber bosses",
+        "type": "Boss",
+        "stats": [
+          "118 armor",
+          "+40 bonus armor",
+          "+20 Stamina",
+          "+24 attack power"
+        ],
+        "note": "Clear the side rooms before Darkmaster Gandling. Several of those bosses share Cadaverous drops."
+      },
+      "15064": {
+        "name": "Warbear Harness",
+        "icon": 43,
+        "quality": "Rare",
+        "bind": "BoE",
+        "location": "Crafted",
+        "from": "Leatherworking",
+        "type": "Craft",
+        "stats": [
+          "158 armor",
+          "+11 Strength",
+          "+18 Agility",
+          "+27 Stamina"
+        ],
+        "note": "Buy a finished harness or commission a leatherworker for a chest with Stamina and Agility."
+      },
+      "15065": {
+        "name": "Warbear Woolies",
+        "icon": 36,
+        "quality": "Rare",
+        "bind": "BoE",
+        "location": "Crafted",
+        "from": "Leatherworking",
+        "type": "Craft",
+        "stats": [
+          "+28 Strength",
+          "+18 Agility",
+          "+12 Stamina"
+        ],
+        "note": "Craft these with Leatherworking or buy them on the auction house. The Strength favors threat over the defensive stats on Warstrife Leggings."
+      },
+      "15411": {
+        "name": "Mark of Fordring",
+        "icon": 41,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Western Plaguelands",
+        "from": "In Dreams",
+        "type": "Quest",
+        "stats": [
+          "+26 attack power",
+          "+1% crit"
+        ],
+        "note": "This choice shares the In Dreams reward with Fordring’s Seal. If you chose the healing ring, use another necklace from this list."
+      },
+      "15855": {
+        "name": "Ring of Protection",
+        "icon": 11,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Eastern Plaguelands",
+        "from": "Hidden Treasures",
+        "type": "Quest",
+        "stats": [
+          "+150 armor",
+          "+9 Stamina"
+        ],
+        "note": "Complete the Darrowshire story and open the reward chest for Hidden Treasures. Choose the armor ring."
+      },
+      "17713": {
+        "name": "Blackstone Ring",
+        "icon": 26,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Maraudon",
+        "from": "Princess Theradras",
+        "type": "Boss",
+        "stats": [
+          "+20 attack power",
+          "+1% hit",
+          "+6 Stamina"
+        ],
+        "note": "Take the inner route to Princess Theradras at Earth Song Falls. This ring is a direct boss drop."
+      },
+      "17759": {
+        "name": "Mark of Resolution",
+        "icon": 28,
+        "quality": "Uncommon",
+        "bind": "BoP",
+        "location": "Western Plaguelands",
+        "from": "Alas, Andorhal",
+        "type": "Quest",
+        "stats": [
+          "1% stun and fear avoidance",
+          "Use · absorb 546–1,014 physical damage"
+        ],
+        "note": "Complete Alas, Andorhal. Use the trinket before a burst of physical damage. The shield lasts up to 10 seconds."
+      },
+      "18370": {
+        "name": "Vigilance Charm",
+        "icon": 29,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Dire Maul · West",
+        "from": "Immol’thar",
+        "type": "Boss",
+        "stats": [
+          "+10 Strength",
+          "Use · +20% dodge"
+        ],
+        "note": "Disable the pylons and defeat Immol’thar. The dodge effect ends after 20 seconds or three dodges."
+      },
+      "18413": {
+        "name": "Cloak of Warding",
+        "icon": 3,
+        "quality": "Rare",
+        "bind": "BoE",
+        "location": "Crafted",
+        "from": "Tailoring",
+        "type": "Craft",
+        "stats": [
+          "44 armor",
+          "+170 bonus armor",
+          "+5 Defense"
+        ],
+        "note": "Buy a finished cloak or commission a tailor. The extra armor makes it most useful against physical damage."
+      },
+      "18531": {
+        "name": "Unyielding Maul",
+        "icon": 14,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Dire Maul · North",
+        "from": "Gordok Tribute",
+        "type": "Tribute",
+        "stats": [
+          "53 weapon DPS",
+          "+240 armor",
+          "+15 Stamina",
+          "+11 Defense"
+        ],
+        "note": "Arrange a tribute run before starting. Spare the guards on the way to King Gordok and loot the tribute chest after the fight."
+      },
+      "19058": {
+        "name": "Golden Mantle of the Dawn",
+        "icon": 44,
+        "quality": "Rare",
+        "bind": "BoE",
+        "location": "Crafted",
+        "from": "Leatherworking",
+        "type": "Craft",
+        "stats": [
+          "129 armor",
+          "+13 Strength",
+          "+11 Agility",
+          "+20 Stamina"
+        ],
+        "note": "Commission a leatherworker with the Argent Dawn pattern or buy the finished shoulders."
+      },
+      "19325": {
+        "name": "Don Julio's Band",
+        "icon": 37,
+        "quality": "Epic",
+        "bind": "BoP",
+        "location": "Alterac Valley",
+        "from": "Stormpike Guard",
+        "type": "Reputation",
+        "stats": [
+          "+14 attack power",
+          "+1% hit",
+          "+1% crit",
+          "+10 Stamina"
+        ],
+        "note": "Reach Exalted with Stormpike Guard and buy the ring from an Alliance Alterac Valley supply officer. The same reputation unlocks The Unstoppable Force."
+      },
+      "19491": {
+        "name": "Amulet of the Darkmoon",
+        "icon": 33,
+        "quality": "Epic",
+        "bind": "BoP",
+        "location": "Darkmoon Faire",
+        "from": "Gelvas Grimegate",
+        "type": "Vendor",
+        "stats": [
+          "+10 Strength",
+          "+19 Agility",
+          "+10 Stamina"
+        ],
+        "note": "Exchange 1,200 Darkmoon Faire Prize Tickets with Gelvas Grimegate while the Faire is in town."
+      },
+      "22150": {
+        "name": "Beads of Ogre Might",
+        "icon": 17,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Dire Maul · Library",
+        "from": "Falrin’s Vendetta",
+        "type": "Quest",
+        "stats": [
+          "+24 attack power",
+          "+1% hit",
+          "+7 Stamina"
+        ],
+        "note": "Bring Falrin Treeshaper 25 Ogre Warbeads for Falrin’s Vendetta during the Tier 0.5 chain. Choose the necklace as your reward."
+      },
+      "22321": {
+        "name": "Heart of Wyrmthalak",
+        "icon": 47,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Lower Blackrock Spire",
+        "from": "Overlord Wyrmthalak",
+        "type": "Boss",
+        "stats": [
+          "+13 Fire resistance",
+          "Chance to deal Fire damage"
+        ],
+        "note": "A threat option for pulls with orcs, where the Fire effect deals triple damage. Loot it from the final boss."
+      },
+      "23198": {
+        "name": "Idol of Brutality",
+        "icon": 15,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Stratholme · Undead",
+        "from": "Magistrate Barthilas",
+        "type": "Boss",
+        "stats": [
+          "Maul and Swipe cost 2 less Rage"
+        ],
+        "note": "Enter through the service gate and kill the magistrate on the route to the Slaughterhouse. This is the sustained tanking idol."
+      },
+      "226796": {
+        "name": "Feralheart Wristguards",
+        "icon": 5,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Scholomance / Stratholme",
+        "from": "Trash mobs",
+        "type": "Tier 0.5",
+        "stats": [
+          "79 armor",
+          "+16 Stamina",
+          "+8 Strength",
+          "+5 Agility",
+          "+3 Defense"
+        ],
+        "note": "Loot or buy Wildheart Bracers for An Earnest Proposition. Check Deliana for the Bear wrist option if you already turned in the bracers."
+      },
+      "226797": {
+        "name": "Feralheart Waistguard",
+        "icon": 7,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Scholomance / LBRS",
+        "from": "Trash mobs",
+        "type": "Tier 0.5",
+        "stats": [
+          "102 armor",
+          "+18 Stamina",
+          "+11 Strength",
+          "+9 Agility",
+          "+7 Defense"
+        ],
+        "note": "Loot or buy a Wildheart Belt and complete part 2 with the gloves. Check Deliana for the Waistguard if you already completed this stage."
+      },
+      "226798": {
+        "name": "Feralheart Pauldrons",
+        "icon": 2,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Lower Blackrock Spire",
+        "from": "Gizrul the Slavener",
+        "type": "Tier 0.5",
+        "stats": [
+          "136 armor",
+          "+50 bonus armor",
+          "+18 Stamina",
+          "+12 Strength",
+          "+8 Agility",
+          "+5 Defense"
+        ],
+        "note": "Get Wildheart Spaulders from Gizrul the Slavener and complete part 3 of Deliana’s dungeon set chain in Ironforge. Include Mother Smolderweb for the boots on the same run."
+      },
+      "226799": {
+        "name": "Feralheart Legguards",
+        "icon": 8,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Stratholme · Undead",
+        "from": "Baron Rivendare",
+        "type": "Tier 0.5",
+        "stats": [
+          "160 armor",
+          "+31 Stamina",
+          "+16 Strength",
+          "+9 Agility",
+          "+9 Defense"
+        ],
+        "note": "Get Wildheart Kilt from Baron Rivendare and complete part 3 of Deliana’s dungeon set chain in Ironforge. Bring the Wildheart Boots and Spaulders for this stage."
+      },
+      "226801": {
+        "name": "Feralheart Faceguard",
+        "icon": 0,
+        "quality": "Epic",
+        "bind": "BoP",
+        "location": "Scholomance",
+        "from": "Darkmaster Gandling",
+        "type": "Tier 0.5",
+        "stats": [
+          "150 armor",
+          "+70 bonus armor",
+          "+30 Stamina",
+          "+18 Strength",
+          "+11 Agility",
+          "+4 Defense"
+        ],
+        "note": "Get Wildheart Cowl from Darkmaster Gandling and complete part 4 of Deliana’s dungeon set chain in Ironforge. Choose the Faceguard for Bear. The Cap is the Cat version."
+      },
+      "226802": {
+        "name": "Feralheart Grips",
+        "icon": 6,
+        "quality": "Epic",
+        "bind": "BoP",
+        "location": "Stratholme · Live",
+        "from": "The Unforgiven",
+        "type": "Tier 0.5",
+        "stats": [
+          "108 armor",
+          "+15 Stamina",
+          "+11 Strength",
+          "+7 Agility",
+          "+7 Defense",
+          "+1% dodge"
+        ],
+        "note": "Get Wildheart Gloves from The Unforgiven and complete part 2 of Deliana’s dungeon set chain in Ironforge. The base gloves are tradable. If you have completed the stage, check the set vendor for Grips."
+      },
+      "226803": {
+        "name": "Feralheart Treads",
+        "icon": 9,
+        "quality": "Epic",
+        "bind": "BoP",
+        "location": "Lower Blackrock Spire",
+        "from": "Mother Smolderweb",
+        "type": "Tier 0.5",
+        "stats": [
+          "127 armor",
+          "+26 Stamina",
+          "+12 Strength",
+          "+7 Agility",
+          "+3 Defense"
+        ],
+        "note": "Get Wildheart Boots from Mother Smolderweb and complete part 3 of Deliana’s dungeon set chain in Ironforge. Choose Treads for tanking. Get the matching shoulders from Gizrul."
+      },
+      "226804": {
+        "name": "Feralheart Armor",
+        "icon": 4,
+        "quality": "Epic",
+        "bind": "BoP",
+        "location": "Upper Blackrock Spire",
+        "from": "General Drakkisath",
+        "type": "Tier 0.5",
+        "stats": [
+          "185 armor",
+          "+120 bonus armor",
+          "+29 Stamina",
+          "+18 Strength",
+          "+12 Agility",
+          "+5 Defense"
+        ],
+        "note": "Get Wildheart Vest from General Drakkisath and complete part 4 of Deliana’s dungeon set chain in Ironforge. The chest and helm share the final turn-in."
+      },
+      "252484": {
+        "name": "Timbermaw Tunic",
+        "icon": 34,
+        "quality": "Epic",
+        "bind": "BoE",
+        "location": "Crafted",
+        "from": "Leatherworking",
+        "type": "Craft",
+        "stats": [
+          "+33 Strength",
+          "+18 Agility",
+          "+1% crit"
+        ],
+        "note": "Commission a leatherworker with the Timbermaw pattern or buy the finished chest. It trades Stamina for Strength and crit."
+      },
+      "252485": {
+        "name": "Warbear Helm",
+        "icon": 42,
+        "quality": "Epic",
+        "bind": "BoE",
+        "location": "Crafted",
+        "from": "Leatherworking",
+        "type": "Craft",
+        "stats": [
+          "152 armor",
+          "+18 Strength",
+          "+14 Agility",
+          "+33 Stamina"
+        ],
+        "note": "Buy the finished helm or ask a leatherworker. A high-Stamina option before the final Feralheart turn-in."
+      },
+      "260216": {
+        "name": "Ouroboros Ring",
+        "icon": 10,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Blackmaw Hold",
+        "from": "Blackmaw Reclamation",
+        "type": "Quest",
+        "stats": [
+          "+100 armor",
+          "+13 Stamina",
+          "+7 Strength"
+        ],
+        "note": "Reach Neutral with Timbermaw Hold and pick up Blackmaw Reclamation in Azshara before entering the dungeon. Choose the ring at turn-in."
+      },
+      "272396": {
+        "name": "Shifter's Belt",
+        "icon": 35,
+        "reals": 100,
+        "quality": "Epic",
+        "bind": "BoP",
+        "location": "Booty Bay",
+        "from": "Pix Xizzix",
+        "type": "Vendor",
+        "stats": [
+          "+14 Strength",
+          "+24 Agility",
+          "+11 Stamina"
+        ],
+        "note": "Buy the Druid belt for 100 Tarnished Undermine Reals from the Undermine Trader in Stranglethorn Vale."
+      },
+      "272408": {
+        "name": "Cutthroat's Signet",
+        "icon": 38,
+        "reals": 75,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Booty Bay",
+        "from": "Pix Xizzix",
+        "type": "Vendor",
+        "stats": [
+          "+14 Agility",
+          "+1% hit",
+          "+8 Stamina"
+        ],
+        "note": "Trade 75 Tarnished Undermine Reals to Pix Xizzix. The extra hit helps if you replace Truestrike Shoulders."
+      },
+      "272414": {
+        "name": "Howler's Furs",
+        "icon": 39,
+        "reals": 75,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Booty Bay",
+        "from": "Pix Xizzix",
+        "type": "Vendor",
+        "stats": [
+          "+28 attack power",
+          "+1% hit",
+          "+8 Stamina"
+        ],
+        "note": "Trade 75 Tarnished Undermine Reals to the Undermine Trader in Stranglethorn Vale."
+      },
+      "272415": {
+        "name": "Stalwart Cloak",
+        "icon": 19,
+        "reals": 75,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Booty Bay",
+        "from": "Pix Xizzix",
+        "type": "Vendor",
+        "stats": [
+          "46 armor",
+          "+80 bonus armor",
+          "+14 Stamina",
+          "+1% hit"
+        ],
+        "note": "Spend 75 Tarnished Undermine Reals for a mix of hit and durability."
+      },
+      "272428": {
+        "name": "Enraged Idol",
+        "icon": 31,
+        "reals": 50,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Booty Bay",
+        "from": "Pix Xizzix",
+        "type": "Vendor",
+        "stats": [
+          "Enrage generates 10 extra Rage"
+        ],
+        "note": "Costs 50 Tarnished Undermine Reals. Use before the pull for extra Rage, then switch to Idol of Brutality if you have it."
+      },
+      "272437": {
+        "name": "Adaptive Combat Assistant",
+        "icon": 13,
+        "reals": 125,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Booty Bay",
+        "from": "Pix Xizzix",
+        "type": "Vendor",
+        "stats": [
+          "1.1% less dodge and parry",
+          "Use · 450 damage shield for 15 sec"
+        ],
+        "note": "Costs 125 Tarnished Undermine Reals. Use before a hit. Only one Undermine trinket can be equipped at a time."
+      },
+      "275736": {
+        "name": "Horn of Ve'han",
+        "icon": 1,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Mount Hyjal",
+        "from": "Work Well Done",
+        "type": "Quest",
+        "stats": [
+          "+10 Stamina",
+          "+5 Defense",
+          "+1.3% hit"
+        ],
+        "note": "Follow the Mount Hyjal quest chain and choose the horn at the final reward selection. Check your earlier choice before planning around it."
+      },
+      "280059": {
+        "name": "Tuskblade Halberd",
+        "icon": 30,
+        "quality": "Rare",
+        "bind": "BoP",
+        "location": "Blackmaw Hold",
+        "from": "Bonesnout the Unbroken",
+        "type": "Boss",
+        "stats": [
+          "51.4 weapon DPS",
+          "+14 Agility",
+          "+18 Stamina",
+          "−2% dodge and parry chance"
+        ],
+        "note": "Take the path to Bonesnout. The halberd is a two-handed polearm and requires polearm training."
+      }
+    }
+  },
   "feral": {
     "guides": [
       "https://www.method.gg/wow-forever/class-guides/feral-dps-druid/bis-gear-and-stats",

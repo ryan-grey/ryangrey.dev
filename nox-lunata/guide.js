@@ -2,7 +2,7 @@
 (async function () {
   const $ = id => document.getElementById(id);
   const names = ['Method','Icy Veins','Wowhead'];
-  const result = await fetch('/nox-lunata/gear.json?v=3');
+  const result = await fetch('/nox-lunata/gear.json?v=4');
   if (!result.ok) throw Error('Gear unavailable');
   const catalog = await result.json();
   const allFor = slot => [...new Set([...slot.picks,...slot.other])];
@@ -10,23 +10,33 @@
   const icon = name => '<svg aria-hidden="true"><use href="#'+name+'"/></svg>';
   const outside = (url,txt) => '<a target="_blank" rel="noopener" href="'+url+'">'+label(txt)+'</a>';
   const dlg = $('details');
-  let items, slots, guides, storeKey, consensus, custom, mode, owned, classic, feral;
+  let items, slots, guides, storeKey, consensus, custom, mode, owned, classic, feral, bear, view;
+  const bearPresets = ['Method','Icy Veins','Icy Veins budget'];
   const session = new Map();
   let farm = false;
   let current = null;
   let opener;
   const targets = () => mode==='main' ? consensus : mode==='custom' ? custom :
     mode==='drops' ? slots.map((s,i)=>s.dungeon || consensus[i]) : slots.map(s=>s.picks[Number(mode)]);
-  const price = id => feral ? undefined : catalog.market.prices[id];
+  const price = id => feral || bear ? undefined : catalog.market.prices[id];
   const coins = value => Math.floor(value/10000)+'g '+Math.floor(value/100)%100+'s '+value%100+'c';
   const optionsFor = slot => allFor(slot).filter(id=>{
-    if(feral || !['main','drops'].includes(mode)) return true;
+    if(feral || bear || !['main','drops'].includes(mode)) return true;
     return items[id].bind!=='BoE' || (mode==='main' && price(id)<1000000);
   });
   function budget(picks){
     const bar=$('budget');
     bar.hidden=feral;
     if(feral) return;
+    if(bear){
+      const summary = mode==='main'
+        ? view==='bear' ? 'Bear BiS · Armor and mitigation' : 'Bear Alt · Dungeon and quest options'
+        : mode==='custom' ? 'Custom Bear set' : bearPresets[Number(mode)]+' · Bear tank';
+      const count=picks.filter(id=>items[id].type==='Tier 0.5').length;
+      const reals=picks.reduce((sum,id)=>sum+(items[id].reals || 0),0);
+      bar.innerHTML='<strong>'+summary+'</strong><span>'+count+' Tier 0.5 '+(count===1?'piece':'pieces')+' · '+reals+' Reals · '+picks.length+' slots</span>';
+      return;
+    }
     const boes=picks.filter(id=>items[id].bind==='BoE');
     const left=boes.filter(id=>!owned.has(id));
     const total=ids=>ids.reduce((s,id)=>s+price(id),0);
@@ -38,13 +48,20 @@
   }
   function save() {
     const snapshot = {mode,custom,owned:[...owned],classic};
+    if(bear){
+      // One collection, independent custom picks for the two Bear tabs.
+      const earlier=session.get(storeKey)?.views;
+      snapshot.views={...earlier,[view]:{mode,custom}};
+      delete snapshot.mode;
+      delete snapshot.custom;
+    }
     session.set(storeKey,snapshot);
     try { localStorage.setItem(storeKey,JSON.stringify(snapshot)); }
     catch { $('note').textContent = 'Browser storage unavailable. Changes will last for this visit.'; }
   }
   const bind = item => '<span class="bind '+item.bind+'">'+item.bind+'</span>';
   function thumb(item) {
-    const x = item.icon%8 * 100/7, y = Math.floor(item.icon/8)*25;
+    const x = item.icon%8 * 100/7, y = Math.floor(item.icon/8)*(bear?20:25);
     return '<span aria-hidden="true" class="thumb '+item.quality+(item.strip?' extraIcon':'')+'" style="--tx:'+x+'%;--ty:'+y+'%"></span>';
   }
   function tile(index,id) {
@@ -108,10 +125,18 @@
   function inspect(index,id){
     current={index,id};
     const slot=slots[index], it=items[id], chosen=targets()[index]===id;
-    const books=names.filter((n,i)=>slot.picks[i]===id);
+    const books=(bear?bearPresets:names).filter((n,i)=>slot.picks[i]===id);
     const alt=optionsFor(slot).filter(x=>x!==id);
+    if(bear){
+      const peer=id===slot.recommended ? slot.alternative : slot.recommended;
+      const i=alt.indexOf(peer);
+      if(i>0) alt.unshift(alt.splice(i,1)[0]);
+    }
     let info=books.map(n=>outside(guides[names.indexOf(n)],n)).join(' · ');
-    if(it.strip){
+    if(bear){
+      info=books.map(n=>outside(guides[n==='Method'?0:1],n)).join(' · ');
+      if(!info) info=outside('https://www.wowhead.com/forever/item='+id,'Forever item record');
+    }else if(it.strip){
       info=it.reference!=null ? outside(guides[it.reference],names[it.reference]+' alternative') :
         outside('https://www.wowhead.com/forever/item='+id,'Forever item record');
     }else if(!books.length){
@@ -123,6 +148,8 @@
       info=refs.join(' · ');
     }
     const compare=alt.map(oid=>tile(index,oid)).join('');
+    const credit=bear ? (id===slot.recommended?'Bear BiS':id===slot.alternative?'Bear Alt':'Other Bear option')
+      : books.length?'Top choice in '+books.length+'/3 lists':'Other pick';
     showDialog(slot.slot+' · '+it.type,
       '<div class="dialogTitle">'+thumb(it)+'<div><h2 id="dialogHeading">'+label(it.name)+'</h2>'+
       '<div class="detailMeta">'+it.quality+bind(it)+(it.bind==='BoE'?'Binds when equipped':'Binds when picked up')+'</div></div></div>'+
@@ -130,7 +157,7 @@
       (price(id)?'<p class="sub">'+coins(price(id))+' · '+label(catalog.market.house)+' · '+label(catalog.market.date)+'</p>':'')+
       '<h3>'+label(it.location)+' · '+label(it.from)+'</h3><p>'+label(it.note)+'</p>'+
       (it.type==='Tier 0.5'?'<p class="sub">'+outside('https://www.method.gg/wow-forever/dungeon-tier-sets-and-full-tier-dungeon-set-quest-chain-guide-in-wow-forever','Wildheart upgrade chain ↗')+'</p>':'')+
-      '<div class="byline">'+(books.length?'Top choice in '+books.length+'/3 lists':'Other pick')+' · '+info+'</div>'+
+      '<div class="byline">'+credit+' · '+info+'</div>'+
       '<p class="sub">Armory snapshot · '+label(slot.worn)+'</p>'+
       '<div class="actions">'+(chosen?'':'<button class="action" id="choose">Use in my set</button>')+
       '<button class="action" data-tick="'+id+'">'+(owned.has(id)?'Undo collected':'Mark collected')+'</button>'+
@@ -140,12 +167,26 @@
   }
   function sources(){
     current=null;
+    if(bear){
+      const descriptions=[
+        'The defensive pre-raid list prioritizes armor, Stamina and Defense. Its first trinket requires Blacksmithing 225.',
+        'The complete and affordable Bear presets trade some mitigation for hit, expertise and threat.',
+        'The tank guide explains defensive weapon swaps, trinkets and alternative drops. Raid gear is excluded here.'
+      ];
+      showDialog('Sources & method','<h2 id="dialogHeading">Bear tank gear</h2>'+
+        '<p>Bear BiS follows Method’s defensive set with The Lion Horn of Stormwind in place of the blacksmith-only trinket. The Alliance ring is Ouroboros Ring.</p>'+
+        '<p>Bear Alt gives every slot a different target without requiring finished Tier 0.5 gear. Beads of Ogre Might comes from the upgrade quest chain. Use Enraged Idol before a pull and Idol of Brutality for longer fights.</p>'+
+        '<p>Each tab saves its own picks. Both count items from the same Bear collection. The totals show the Reals required for the full selected set.</p>'+
+        names.map((n,i)=>'<div class="guideRow">'+outside(guides[i],n+' ↗')+'<p>'+descriptions[i]+'</p></div>').join('')+
+        '<p class="sub">Checked December 25, 2026. '+outside('https://forever.warcraftdb.com/','Warcraft DB')+' supplies item stats and binding details. Tier 0.5 locations show where to find the Wildheart piece. The portrait and equipped-item snapshot are from December 21.</p>');
+      return;
+    }
     const rationale = feral
       ? 'The shoulders and wrists split three ways. Truestrike Shoulders and Blackmist Armguards add 2.5% hit together and can be farmed on the same Upper Blackrock Spire run. All three lists use two-handed weapons, so there are 16 slots.'
       : 'For Restoration, the head, shoulders, back and waist use budget replacements. Recommended limits each BoE to under 100g at the listed snapshot. Dungeon swaps replaces those four slots with boss drops. The three source presets retain their original picks. The legs split three ways, so Feralheart Pants complete a four-piece set.';
     const descriptions = feral ? [
       'Feral DPS pre-raid list and alternatives, including the Cat pieces of Feralheart Raiment.',
-      'Complete Feral Cat DPS list and affordable alternatives. Bear tank presets are excluded.',
+      'Complete Feral Cat DPS list and affordable alternatives. Tank gear has its own Bear tabs.',
       'The author’s recommended Cat set before raiding. It favors accessible gear over lengthy Tier 0.5 upgrades.'
     ] : [
       'Restoration pre-raid set and alternatives. The comparison uses one-hand plus off-hand.',
@@ -203,25 +244,36 @@
   $('sd').onclick=()=>{setPortrait(true);save();};
   for(const id of ['binding','lookup','scope','needed']) $(id).addEventListener('input',renderFarm);
   function changeSpec(){
-    const cat = location.hash === '#feral';
-    if(feral===cat) return;
+    const hash=location.hash.slice(1);
+    const next=['feral','bear','bear-alt'].includes(hash)?hash:'restoration';
+    if(view===next) return;
     if(dlg.open) dlg.close();
     current=null;
-    feral=cat;
-    ({items,slots,guides}=feral ? catalog.feral : catalog);
-    storeKey=feral?'nox.feral.phase1':'nox.restoration.phase1';
-    consensus=slots.map(({picks:[a,b,c],preferred,recommended})=>recommended || (b===c ? b : a===b || a===c ? a : preferred || a));
+    view=next;
+    feral=view==='feral';
+    bear=view==='bear'||view==='bear-alt';
+    ({items,slots,guides}=bear ? catalog.bear : feral ? catalog.feral : catalog);
+    storeKey='nox.'+(bear?'bear':view)+'.phase1';
+    consensus=slots.map(({picks:[a,b,c],preferred,recommended,alternative})=>
+      view==='bear-alt'?alternative:recommended || (b===c ? b : a===b || a===c ? a : preferred || a));
     let saved=session.get(storeKey);
     if(!saved) try { saved=JSON.parse(localStorage.getItem(storeKey)); } catch {}
-    custom=slots.map((slot,i)=>allFor(slot).includes(saved?.custom?.[i])?saved.custom[i]:consensus[i]);
-    mode=['main','0','1','2','custom'].includes(saved?.mode)||(!feral&&saved?.mode==='drops')?saved.mode:'main';
-    $('preset').querySelector('[value=drops]').hidden=feral;
+    if(saved) session.set(storeKey,saved);
+    const choices=bear?saved?.views?.[view]:saved;
+    custom=slots.map((slot,i)=>allFor(slot).includes(choices?.custom?.[i])?choices.custom[i]:consensus[i]);
+    mode=['main','0','1','2','custom'].includes(choices?.mode)||(view==='restoration'&&choices?.mode==='drops')?choices.mode:'main';
+    $('preset').querySelector('[value=drops]').hidden=feral||bear;
+    $('preset').querySelector('[value="2"]').textContent=bear?bearPresets[2]:names[2];
     owned=new Set(Array.isArray(saved?.owned)?saved.owned.filter(id=>Number.isInteger(id)&&items[id]):[]);
     document.body.classList.toggle('feral',feral);
-    document.title='Nox Lunata · '+(feral?'Feral Cat DPS':'Restoration Druid')+' Pre-Raid BiS | WoW Forever';
-    $('specialty').textContent=feral?'Feral Cat DPS':'Restoration Druid';
-    $(feral?'cat':'heals').setAttribute('aria-current','page');
-    $(feral?'heals':'cat').removeAttribute('aria-current');
+    document.body.classList.toggle('bear',bear);
+    const title=bear?'Feral Bear Tank':feral?'Feral Cat DPS':'Restoration Druid';
+    document.title='Nox Lunata · '+title+' Pre-Raid '+(view==='bear-alt'?'Alternatives':'BiS')+' | WoW Forever';
+    $('specialty').textContent=title;
+    document.querySelectorAll('.specializations a').forEach(a=>{
+      if(a.hash==='#'+view) a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
     $('guideLinks').innerHTML=names.map((name,i)=>outside(guides[i],name)).join(' · ');
     $('binding').value='any'; $('lookup').value=''; $('needed').checked=false; $('scope').value='picks';
     setPortrait(!!saved?.classic);
